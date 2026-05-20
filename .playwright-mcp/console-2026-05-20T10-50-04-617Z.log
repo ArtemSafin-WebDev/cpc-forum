@@ -1,0 +1,13 @@
+[     120ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggexSvfedN4.woff2 @ https://cpc.forum/:1
+[     120ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://static.tildacdn.com/tild3235-3633-4733-b631-623737333065/Oswald-Bold.woff @ https://cpc.forum/:1
+[     136ms] [WARNING] Allow attribute will take precedence over 'allowfullscreen'. @ https://cpc.forum/:149
+[     155ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggOxSvfedN62Zw.woff2 @ https://cpc.forum/:706
+[     155ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://static.tildacdn.com/tild3634-6165-4564-a334-313034653835/Oswald-Medium.woff @ https://cpc.forum/:706
+[    2347ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://static.tildacdn.com/tild3435-3631-4932-b135-393064313630/Oswald-SemiBold.woff @ https://static.tildacdn.com/ws/project22043856/tilda-blocks-page118601516.min.js?t=1779203276:57
+[    2426ms] [LOG] Решение для cpc.forum @ https://victorycorp.ru/index.php?ref=&page=https%3A%2F%2Fcpc.forum%2F:2
+[    2426ms] [LOG] 2 @ https://victorycorp.ru/index.php?ref=&page=https%3A%2F%2Fcpc.forum%2F:393
+[    2426ms] [LOG] 3 @ https://victorycorp.ru/index.php?ref=&page=https%3A%2F%2Fcpc.forum%2F:393
+[    2426ms] [LOG] 1 @ https://victorycorp.ru/index.php?ref=&page=https%3A%2F%2Fcpc.forum%2F:393
+[    2426ms] [LOG] STATUS ACTIVE @ https://victorycorp.ru/index.php?ref=&page=https%3A%2F%2Fcpc.forum%2F:393
+[    2426ms] [LOG] BALANCE PLUS @ https://victorycorp.ru/index.php?ref=&page=https%3A%2F%2Fcpc.forum%2F:393
+[    4469ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://worldtimeapi.org/api/timezone/Europe/Moscow:0

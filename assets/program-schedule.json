@@ -1,0 +1,513 @@
+{
+  "halls": [
+    {
+      "id": "hall-1",
+      "name": "Зал 1",
+      "items": [
+        {
+          "type": "talk",
+          "time": "10:05",
+          "duration": "20 мин",
+          "speakerName": "Дмитрий Форман",
+          "title": "Конец эры лидогенерации: что делать, когда заявок много, а продаж нет",
+          "speakerDescription": "Digital-директор компании «Самолёт»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/dmitriy-forman.png"
+        },
+        {
+          "type": "talk",
+          "time": "10:30",
+          "duration": "20 мин",
+          "speakerName": "Антон Карпов",
+          "title": "Перфоманс или медийка: как Ёбидоёби соблюдает баланс",
+          "speakerDescription": "Креативный директор «Ёбидоёби»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/anton-karpov.png"
+        },
+        {
+          "type": "talk",
+          "time": "10:55",
+          "duration": "20 мин",
+          "speakerName": "Артём Цветков",
+          "title": "Линия боевого соприкосновения маркетинга 2026",
+          "speakerDescription": "Коммерческий директор «Нескучные Финансы»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/artem-tsvetkov.png"
+        },
+        {
+          "type": "talk",
+          "time": "11:20",
+          "duration": "20 мин",
+          "speakerName": "Олег Егоров",
+          "title": "Как привлекать клиентов бизнесу с низкой частотой покупок: опыт Flowwow",
+          "speakerDescription": "CMO Flowwow",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/oleg-egorov.png"
+        },
+        {
+          "type": "talk",
+          "time": "11:45",
+          "duration": "20 мин",
+          "speakerName": "Алёна Руменко",
+          "title": "Как Skyeng перестроил трафик после блокировок YouTube и нашёл новую точку роста",
+          "speakerDescription": "Менеджер YouTube-канала Skyeng",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/alena-rumenko.png"
+        },
+        {
+          "type": "talk",
+          "time": "12:10",
+          "duration": "20 мин",
+          "speakerName": "Никита Зорин",
+          "title": "Бизнес онлайн-кинотеатров и martech в работе с аудиторией",
+          "speakerDescription": "Директор по операционному маркетингу RUTUBE и PREMIER",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/nikita-zorin.png"
+        },
+        {
+          "type": "talk",
+          "time": "12:35",
+          "duration": "20 мин",
+          "speakerName": "Виктория Гузенко",
+          "title": "История успеха: виральный проект Купера и артиста Sqwoz Bab",
+          "speakerDescription": "Руководитель SMM&IM в Купере",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/viktoriya-guzenko.png"
+        },
+        {
+          "type": "talk",
+          "time": "13:00",
+          "duration": "20 мин",
+          "speakerName": "Мария Опритова",
+          "title": "Монетизация контента за пределами блога: как Яндекс Ритм помогает находить новую аудиторию и зарабатывать",
+          "speakerDescription": "Руководитель продукта Яндекс Ритм",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/mariya-opritova.png"
+        },
+        {
+          "type": "talk",
+          "time": "13:25",
+          "duration": "20 мин",
+          "speakerName": "Анастасия Девятых",
+          "title": "Тема уточняется",
+          "speakerDescription": "CMO Lapochka Drinks",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/anastasiya-devyatyh.png"
+        },
+        {
+          "type": "talk",
+          "time": "15:00",
+          "duration": "20 мин",
+          "speakerName": "Ильяна Левина",
+          "title": "Тренды интернет-маркетинга 2026: главное из 100+ российских и международных исследований про продвижение бизнеса",
+          "speakerDescription": "Стратегический партнер международной компании МЕТТА",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/ilyana-levina.png"
+        },
+        {
+          "type": "talk",
+          "time": "15:20",
+          "duration": "20 мин",
+          "speakerName": "Светлана Сугацкая",
+          "title": "Как использовать лимитированные коллекции в стандартных продуктовых линейках и увеличивать узнаваемость бренда и продажи на 30%. Кейс GlobalWhite",
+          "speakerDescription": "Директор по маркетингу «Глобал Дент»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/svetlana-sugatskaya.png"
+        },
+        {
+          "type": "talk",
+          "time": "15:45",
+          "duration": "20 мин",
+          "speakerName": "Юлия Костина",
+          "title": "Перфоманс-маркетинг как система роста: от сегментации к бизнес-результату",
+          "speakerDescription": "Руководитель направления перфоманс-маркетинга в финансовом маркетплейсе Сравни",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/kostina-yuliya.png"
+        },
+        {
+          "type": "talk",
+          "time": "16:10",
+          "duration": "20 мин",
+          "speakerName": "Ольга Маркина",
+          "title": "Омниканальный подход в продвижении",
+          "speakerDescription": "Руководитель направления рекламных проектов, МегаФон ПроБизнес",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/olga-markina.png"
+        },
+        {
+          "type": "talk",
+          "time": "16:35",
+          "duration": "20 мин",
+          "speakerName": "Кирилл Жаворонков",
+          "title": "Продвижение бизнеса через присутствие в среде обитания ваших клиентов",
+          "speakerDescription": "ex-CMO Skillbox, GeekBrains, Ситимобил, Сбер",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/kirill-zhavoronkov.png"
+        },
+        {
+          "type": "talk",
+          "time": "17:00",
+          "duration": "20 мин",
+          "speakerName": "Валерий Курземнек",
+          "title": "Тема уточняется",
+          "speakerDescription": "Директор по маркетингу онлайн-университета «Зерокодер»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/valeriy-kurzemnek.png"
+        },
+        {
+          "type": "talk",
+          "time": "17:25",
+          "duration": "20 мин",
+          "speakerName": "Денис Сметнёв",
+          "title": "Инструменты, которые стали возможны благодаря AI",
+          "speakerDescription": "Сооснователь Skyeng и маркетингового агентства uForce, академический директор магистратуры Бизнес-школы МФТИ",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/denis-smetnev.png"
+        },
+        {
+          "type": "talk",
+          "time": "17:50",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        },
+        {
+          "type": "talk",
+          "time": "18:15",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        },
+        {
+          "type": "talk",
+          "time": "18:40",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        }
+      ]
+    },
+    {
+      "id": "hall-2",
+      "name": "Зал 2",
+      "items": [
+        {
+          "type": "talk",
+          "time": "10:05",
+          "duration": "20 мин",
+          "speakerName": "Антон Ланцов",
+          "title": "Тема уточняется",
+          "speakerDescription": "Автор Telegram-канала «Рыжий М.»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/anton-lantsov.png"
+        },
+        {
+          "type": "talk",
+          "time": "10:30",
+          "duration": "20 мин",
+          "speakerName": "Алексей Успешный",
+          "title": "Где лучше продвигать проекты в 2026 году. MAX или Telegram",
+          "speakerDescription": "Совладелец постинга AnyPost",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/aleksey-uspeshnyy.png"
+        },
+        {
+          "type": "talk",
+          "time": "10:55",
+          "duration": "20 мин",
+          "speakerName": "Евгений Чудов",
+          "title": "CPM в MAX: как формируется цена, когда правил ещё нет",
+          "speakerDescription": "MAX-каналы с аудиторией 1,6 млн+ подписчиков",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/evgeniy-chudov.png"
+        },
+        {
+          "type": "talk",
+          "time": "11:20",
+          "duration": "20 мин",
+          "speakerName": "Ксения Баушева",
+          "title": "Новая точка роста: аудитория, контент и реклама в MAX",
+          "speakerDescription": "Руководитель блока внешних коммуникаций сети каналов Новости Москвы",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/kseniya-bausheva.png"
+        },
+        {
+          "type": "talk",
+          "time": "11:45",
+          "duration": "20 мин",
+          "speakerName": "Антон Попов",
+          "title": "Эффективный инфлюенс-маркетинг: как инструменты Яндекс Рекламы могут усилить вашу стратегию",
+          "speakerDescription": "Руководитель направления по работе с блогерами, Яндекс Реклама",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/anton-popov.png"
+        },
+        {
+          "type": "talk",
+          "time": "12:10",
+          "duration": "20 мин",
+          "speakerName": "Алексей Дощинский",
+          "title": "Как расти через контент в 2026 году: площадки, системный постинг, автоматизация, аналитика и ИИ-советы",
+          "speakerDescription": "CPO Teleport.ru",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/aleksey-doschinskiy.png"
+        },
+        {
+          "type": "talk",
+          "time": "12:35",
+          "duration": "20 мин",
+          "speakerName": "Антон Петроченков",
+          "title": "С нуля до 5000 подписчиков в MAX и первых продаж. Пошаговая инструкция",
+          "speakerDescription": "CEO Convert Monster",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/anton-petrochenkov.png"
+        },
+        {
+          "type": "talk",
+          "time": "13:00",
+          "duration": "20 мин",
+          "speakerName": "Александр Адов",
+          "title": "Реклама в MAX: выводы по итогам первого полугодия 2026 года",
+          "speakerDescription": "Руководитель отдела развития отношений Publish media",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/aleksandr-adov.png"
+        },
+        {
+          "type": "talk",
+          "time": "13:25",
+          "duration": "20 мин",
+          "speakerName": "Анна Борисова",
+          "title": "От контент-мейкера до медийной единицы: как авторы Telegram перераспределяют рекламные бюджеты и формируют спрос",
+          "speakerDescription": "Автор ТГ-канала «Есть контакт» и основатель агентства AB Comm по подбору креативных специалистов",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/anna-borisova.png"
+        },
+        {
+          "type": "talk",
+          "time": "15:00",
+          "duration": "20 мин",
+          "speakerName": "Влад Силантьев",
+          "title": "Авито Реклама на больших бюджетах: выводы после 50 000 000₽ открута",
+          "speakerDescription": "Со-владелец Telescope и Clickise",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/vlad-silantev.png"
+        },
+        {
+          "type": "talk",
+          "time": "15:20",
+          "duration": "20 мин",
+          "speakerName": "Владимир Сургай",
+          "title": "SurgayGPT: ИИ-автоматизация маркетинга TFA.digital",
+          "speakerDescription": "Преподаватель ВШЭ по digital-маркетингу",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/vladimir-surgay.png"
+        },
+        {
+          "type": "talk",
+          "time": "15:45",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        },
+        {
+          "type": "talk",
+          "time": "16:10",
+          "duration": "20 мин",
+          "speakerName": "Антон Власов",
+          "title": "Почему 8 из 10 контент-заводов закрылись и какая модель работает у малого бизнеса в 2026 году",
+          "speakerDescription": "co-founder клуба директоров агентств Галера",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/anton-vlasov.png"
+        },
+        {
+          "type": "talk",
+          "time": "16:35",
+          "duration": "20 мин",
+          "speakerName": "Сергей Стрелкин",
+          "title": "Тема уточняется",
+          "speakerDescription": "CEO Oohdesk",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/sergey-strelkin.png"
+        },
+        {
+          "type": "talk",
+          "time": "17:00",
+          "duration": "20 мин",
+          "speakerName": "Феликс Зинатуллин",
+          "title": "Куда перетекают рекламные бюджеты агентств/бизнеса между платформами и где сейчас хорошо работает реклама?",
+          "speakerDescription": "CEO Церебро Таргет",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/feliks-zinatullin.png"
+        },
+        {
+          "type": "talk",
+          "time": "17:25",
+          "duration": "20 мин",
+          "speakerName": "Тома Суворова",
+          "title": "Тема уточняется",
+          "speakerDescription": "Школа продвижения ВКонтакте «Томат»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/toma-suvorova.png"
+        },
+        {
+          "type": "talk",
+          "time": "17:50",
+          "duration": "20 мин",
+          "speakerName": "Антон Истомин",
+          "title": "Яндекс Директ в 2026: реклама есть, лидов нет. Почему?",
+          "speakerDescription": "Маркетолог-практик с опытом 11+ лет. Автор проекта «ADSкий Яндекс Директ»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/anton-istomin.png"
+        },
+        {
+          "type": "talk",
+          "time": "18:15",
+          "duration": "20 мин",
+          "speakerName": "Семён Гадаев",
+          "title": "ИИ в маркетинге: как два НЕмаркетолога выстроили воронку продаж с помощью ИИ",
+          "speakerDescription": "Заместитель руководителя отдела маркетинга Salebot",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/semen-gadaev.png"
+        },
+        {
+          "type": "talk",
+          "time": "18:40",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "name": "Малый зал",
+      "items": [
+        {
+          "type": "talk",
+          "time": "10:05",
+          "duration": "20 мин",
+          "speakerName": "Олег Шестаков",
+          "title": "Как доминировать в поиске 2026 и получать лиды из органики и нейросетей",
+          "speakerDescription": "Founder & CEO Rush Agency",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/oleg-shestakov.png"
+        },
+        {
+          "type": "talk",
+          "time": "10:30",
+          "duration": "20 мин",
+          "speakerName": "Анна Иванова",
+          "title": "Тема уточняется",
+          "speakerDescription": "Таргетолог, teamlead команды по трафику в Clickise",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/anna-ivanova.png"
+        },
+        {
+          "type": "talk",
+          "time": "10:55",
+          "duration": "20 мин",
+          "speakerName": "Артур Саркисян",
+          "title": "Новая операционная система бизнеса: ИИ, данные и клиентская память",
+          "speakerDescription": "Генеральный директор Calltouch",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/artur-sarkisyan.png"
+        },
+        {
+          "type": "talk",
+          "time": "11:20",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        },
+        {
+          "type": "talk",
+          "time": "11:45",
+          "duration": "20 мин",
+          "speakerName": "Валентин Панченко",
+          "title": "Тема уточняется",
+          "speakerDescription": "Head of Digital Marketing в «Медиалогии»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/valentin-panchenko.png"
+        },
+        {
+          "type": "talk",
+          "time": "12:10",
+          "duration": "20 мин",
+          "speakerName": "Никита Катасонов",
+          "title": "Как доминировать в поиске 2026 и получать лиды из органики и нейросетей",
+          "speakerDescription": "Эксперт по контекстной рекламе и аналитике",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/nikita-katasonov.png"
+        },
+        {
+          "type": "talk",
+          "time": "12:35",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        },
+        {
+          "type": "talk",
+          "time": "13:00",
+          "duration": "20 мин",
+          "speakerName": "Максим Оганов",
+          "title": "Обновляйся или умри: как не закрыть агентство в 2026-м году",
+          "speakerDescription": "Основатель агентства Oganov.Digital",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/maksim-oganov.png"
+        },
+        {
+          "type": "talk",
+          "time": "13:25",
+          "duration": "20 мин",
+          "speakerName": "Борис Синдянкин",
+          "title": "1600+ подписчиков в MAX за 3 месяца по цене от 7,5₽: продвижение через Яндекс Директ",
+          "speakerDescription": "Автор канала «Несносный Дед Pro — Яндекс Директ»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/boris-sindyankin.png"
+        },
+        {
+          "type": "talk",
+          "time": "15:00",
+          "duration": "20 мин",
+          "speakerName": "Владимир Лоцманов",
+          "title": "Практические стратегии лидогенерации в B2C и B2B в 2026: хитрые решения, связки, цифры",
+          "speakerDescription": "Маркетолог-практик",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/vladimir-lotsmanov.png"
+        },
+        {
+          "type": "talk",
+          "time": "15:20",
+          "duration": "20 мин",
+          "speakerName": "Иван Ларцев",
+          "title": "Кто умрет на Авито в 2026 году",
+          "speakerDescription": "Основатель B2BHELP, эксперт по Авито",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/ivan-lartsev.png"
+        },
+        {
+          "type": "talk",
+          "time": "15:45",
+          "duration": "20 мин",
+          "speakerName": "Максим Попов",
+          "title": "Основные процессы и регламенты, которые нужны компании, торгующей на маркетплейсах",
+          "speakerDescription": "Селлер на маркетплейсах РФ, Узбекистана и Вьетнама с выручкой 700 млн+/месяц",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/maksim-popov.png"
+        },
+        {
+          "type": "talk",
+          "time": "16:10",
+          "duration": "20 мин",
+          "speakerName": "Кристина Строкань",
+          "title": "Рост на маркетплейсах в 2026 году. Кому, как и зачем?",
+          "speakerDescription": "Автор Telegram-канала «Курятник. Все о продвижении на маркетплейсах»",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/kristina-strokan.png"
+        },
+        {
+          "type": "talk",
+          "time": "16:35",
+          "duration": "20 мин",
+          "speakerName": "Дмитрий Негодин",
+          "title": "Тема уточняется",
+          "speakerDescription": "Head of platform TGCast Аналитика",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/dmitriy-negodin.png"
+        },
+        {
+          "type": "talk",
+          "time": "17:00",
+          "duration": "20 мин",
+          "speakerName": "Тимур Меджидов",
+          "title": "ИИ в действии: реальные кейсы Roistat, которые прокачали маркетинг",
+          "speakerDescription": "Руководитель производства контента, дизайна и ивентов Roistat",
+          "speakerImage": "https://storage.yandexcloud.net/tgbooster/cpc_speakers/timur-medzhidov.png"
+        },
+        {
+          "type": "talk",
+          "time": "17:25",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        },
+        {
+          "type": "talk",
+          "time": "17:50",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        },
+        {
+          "type": "talk",
+          "time": "18:15",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        },
+        {
+          "type": "talk",
+          "time": "18:40",
+          "duration": "20 мин",
+          "speakerName": "Спикер уточняется",
+          "title": "Тема уточняется"
+        }
+      ]
+    }
+  ]
+}

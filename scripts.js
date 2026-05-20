@@ -1,0 +1,514 @@
+const menuButton = document.querySelector("[data-menu-toggle]");
+const menu = document.querySelector("[data-menu]");
+const modal = document.querySelector("[data-partner-modal]");
+const openModalButtons = document.querySelectorAll("[data-open-partner]");
+const closeModalButton = document.querySelector("[data-close-partner]");
+const programTabs = document.querySelector("[data-program-tabs]");
+const programList = document.querySelector("[data-program-list]");
+const speakersGrid = document.querySelector("[data-speakers-grid]");
+const countdowns = document.querySelectorAll("[data-countdown]");
+const featureAccordions = document.querySelectorAll("[data-accordion]");
+
+const speakers = [
+  {
+    name: "Ксения Собчак",
+    role: "Журналист и телеведущая",
+    image: "https://static.tildacdn.com/tild3561-6138-4361-a430-626530643266/sobchak.png",
+  },
+  {
+    name: "Джон Россман",
+    role: "ex Топ менеджер Amazon",
+    image: "https://static.tildacdn.com/tild3731-6434-4937-a563-613264353861/Person_picture.png",
+    live: true,
+  },
+  {
+    name: "Марат Шайхетдинов",
+    role: "Основатель Clickise, TgConf и CPC Forum",
+    image: "https://static.tildacdn.com/tild6132-6534-4838-b639-323730356134/photo.png",
+  },
+  {
+    name: "Максим Спиридонов",
+    role: "Основатель платформы Нетология, серийный технологический предприниматель с опытом 20+ лет",
+    image: "https://static.tildacdn.com/tild3563-3039-4362-b835-366335343063/photo.png",
+  },
+  {
+    name: "Антон Ланцов",
+    role: "Автор Telegram-Канала Рыжий М.",
+    image: "https://static.tildacdn.com/tild6163-6634-4132-b830-373936376237/photo.png",
+  },
+  {
+    name: "Георгий Лобушкин",
+    role: "Медиаменеджер, автор канала Лобушкин, Лобушкин молнит и шоу ВлобушкинЪ",
+    image: "https://static.tildacdn.com/tild3934-3662-4363-a130-353337353861/Frame_1_1_1.png",
+  },
+  {
+    name: "Артем Цветков",
+    role: "Коммерческий директор «Нескучные Финансы»",
+    image: "https://static.tildacdn.com/tild6536-6138-4236-a263-303335326162/photo.png",
+  },
+  {
+    name: "Алексей Успешный",
+    role: "Совладелец постинга AnyPost",
+    image: "https://static.tildacdn.com/tild6261-3839-4865-b330-626366663539/photo.png",
+  },
+  {
+    name: "Феликс Зинатуллин",
+    role: "СЕО Церебро Таргет",
+    image: "https://static.tildacdn.com/tild6135-3436-4131-b835-636462623765/DSC02374_1_1.png",
+  },
+  {
+    name: "Антон Петроченков",
+    role: "CEO Convert Monster. 1500+ проектов.",
+    image: "https://static.tildacdn.com/tild3535-3466-4337-b131-363663396565/_.png",
+  },
+  {
+    name: "Ксения Баушева",
+    role: "Руководитель блока внешних коммуникаций сети каналов Новости Москвы",
+    image: "https://static.tildacdn.com/tild3738-3637-4638-b130-386166623265/_.png",
+  },
+  {
+    name: "Олег Егоров",
+    role: "CMO Flowwow",
+    image: "https://static.tildacdn.com/tild3163-3336-4439-a561-386463663561/_.png",
+  },
+  {
+    name: "Денис Сметнёв",
+    role: "сооснователь Skyeng & маркетингового агентства uForce, академический директор магистратуры Бизнес-школы МФТИ",
+    image: "https://static.tildacdn.com/tild6332-3031-4464-b239-636439633736/photo.png",
+  },
+  {
+    name: "Алёна Руменко",
+    role: "Менеджер YouTube-канала Skyeng",
+    image: "https://static.tildacdn.com/tild6161-3435-4461-a138-313733616438/_.png",
+  },
+  {
+    name: "Виктория Гузенко",
+    role: "Руководитель SMM&IM в Купере",
+    image: "https://static.tildacdn.com/tild3731-6162-4363-a230-333963373833/_.png",
+  },
+  {
+    name: "Лиза Филатова",
+    role: "Старший менеджер по инфлюенс маркетингу",
+    image: "https://static.tildacdn.com/tild6565-3633-4266-a230-353931666531/telegram-cloud-docum.png",
+  },
+  {
+    name: "Артур Саркисян",
+    role: "Генеральный директор Calltouch",
+    image: "https://static.tildacdn.com/tild6135-3964-4564-b339-333837373133/_.png",
+  },
+  {
+    name: "Никита Зорин",
+    role: "Директор по операционному маркетингу RUTUBE и PREMIER",
+    image: "https://static.tildacdn.com/tild6234-3163-4763-b762-323137616332/_.png",
+  },
+  {
+    name: "Антон Попов",
+    role: "Руководитель направления по работе с блогерами, Яндекс Реклама",
+    image: "https://static.tildacdn.com/tild6631-6330-4332-b539-373734323436/_.png",
+  },
+  {
+    name: "Мария Опритова",
+    role: "Руководитель продукта Яндекс Ритм",
+    image: "https://static.tildacdn.com/tild3663-6133-4331-b431-393037333937/_.png",
+  },
+  {
+    name: "Алексей Дощинский",
+    role: "CPO Teleport.ru. Эксперт по аналитике и автоматизации контента и рекламы",
+    image: "https://static.tildacdn.com/tild3364-3831-4636-b336-343737616165/_.png",
+  },
+  {
+    name: "Семён Гадаев",
+    role: "Заместитель руководителя отдела маркетинга компании Salebot",
+    image: "https://static.tildacdn.com/tild3934-3461-4761-b031-626465393738/_.png",
+  },
+  {
+    name: "Валентин Панченко",
+    role: "Head of Digital Marketing в «Медиалогии»",
+    image: "https://static.tildacdn.com/tild3335-6532-4466-a337-363032303565/_.png",
+  },
+  {
+    name: "Анастасия Девятых",
+    role: "СМО Lapochka Drinks",
+    image: "https://static.tildacdn.com/tild3731-3731-4035-b162-623238653764/_.png",
+  },
+  {
+    name: "Дарья Щурик",
+    role: "Ex Product Owner Revolut / Head of Product Ozon Global",
+    image: "https://static.tildacdn.com/tild3365-6132-4133-b536-343037643836/_.png",
+  },
+  {
+    name: "Кирилл Жаворонков",
+    role: "ex-СМО Skillbox // Geekbrains // Ситимобил // Сбер",
+    image: "https://static.tildacdn.com/tild6438-3861-4834-a339-633731346366/_.png",
+  },
+  {
+    name: "Евгений Чудов",
+    role: "MAX-каналы с аудиторией 1,6 млн+ подписчиков",
+    image: "https://static.tildacdn.com/tild6532-6635-4166-b735-383561666331/photo.png",
+  },
+  {
+    name: "Ильяна Левина",
+    role: "Стратегический партнер международной компании МЕТТА",
+    image: "https://static.tildacdn.com/tild6630-6234-4533-b066-643339623235/_.png",
+  },
+  {
+    name: "Александр Адов",
+    role: "Руководитель отдела развития отношений Publish media",
+    image: "https://static.tildacdn.com/tild6262-3663-4237-b035-346335366232/_.png",
+  },
+  {
+    name: "Юлия Костина",
+    role: "Руководитель направления перфоманс-маркетинга в финансовом маркетплейсе Сравни",
+    image: "https://static.tildacdn.com/tild6335-3665-4264-a238-656636393963/_.png",
+  },
+  {
+    name: "Борис Синдянкин",
+    role: "8 лет опыта в контекстной рекламе. Автор канала «Несносный Дед Pro — Яндекс Директ»",
+    image: "https://static.tildacdn.com/tild3631-6334-4137-b438-323131653866/_.png",
+  },
+  {
+    name: "Владимир Сургай",
+    role: "Приглашенный преподаватель ВШЭ по digital-маркетингу. Собрал коммьюнити из 6000 маркетологов",
+    image: "https://static.tildacdn.com/tild3430-3339-4437-b964-376633613038/_.png",
+  },
+  {
+    name: "Никита Катасонов",
+    role: "Эксперт по контекстной рекламе, аналитике, performance-маркетингу",
+    image: "https://static.tildacdn.com/tild3433-3863-4734-b361-633735373931/_.png",
+  },
+  {
+    name: "Сергей Стрелкин",
+    role: "CEO Oohdesk",
+    image: "https://static.tildacdn.com/tild6334-6466-4336-b463-383563346430/photo.png",
+  },
+  {
+    name: "Максим Оганов",
+    role: "Основатель агентства Oganov.Digital, ментор агентств, автор подкаста «Прибыльный digital»",
+    image: "https://static.tildacdn.com/tild3230-3936-4735-b331-643862663639/oganov.png",
+  },
+  {
+    name: "Олег Шестаков",
+    role: "Founder & CEO Rush Agency",
+    image: "https://static.tildacdn.com/tild3636-6437-4563-a635-333364633931/photo.png",
+  },
+  {
+    name: "Дмитрий Негодин",
+    role: "Head of platform TGCast Аналитика",
+    image: "https://static.tildacdn.com/tild3039-3232-4663-b761-326663663063/_.png",
+  },
+  {
+    name: "Иван Ларцев",
+    role: "Предприниматель, основатель платформы B2BHELP. Эксперт по Авито с 2015 г.",
+    image: "https://static.tildacdn.com/tild6439-6265-4534-a661-336461396566/_.png",
+  },
+  {
+    name: "Владимир Лоцманов",
+    role: "Маркетолог-практик, автор стратегий многих российских компаний и брендов",
+    image: "https://static.tildacdn.com/tild6163-3865-4337-b666-633362316534/lotsmanov.png",
+  },
+  {
+    name: "Дмитрий Форман",
+    role: "Digital-директор компании «Самолёт»",
+    image: "https://static.tildacdn.com/tild3230-6366-4764-a634-653032353938/photo.png",
+  },
+  {
+    name: "Анна Борисова",
+    role: "Автор ТГ-канала «Есть контакт» и основатель агентства AB Comm по подбору креативных специалистов",
+    image: "https://static.tildacdn.com/tild6263-6265-4362-b930-663238363630/IMG_9516_1_2.png",
+  },
+  {
+    name: "Светлана Сугацкая",
+    role: "Директор по маркетингу «Глобал Дент»",
+    image: "https://static.tildacdn.com/tild3763-3830-4337-a266-306262333331/telegram-cloud-photo.png",
+  },
+  {
+    name: "Антон Власов",
+    role: "co-founder клуба директоров агентств Галера и агентства «Белый Квадрат»",
+    image: "https://static.tildacdn.com/tild6631-3437-4465-a631-373631393265/00047_1_1.png",
+  },
+  {
+    name: "Влад Силантьев",
+    role: "Со-владелец Telescope и Clickise",
+    image: "https://static.tildacdn.com/tild6466-3564-4431-a364-333138303738/photo.png",
+  },
+  {
+    name: "Анна Иванова",
+    role: "Таргетолог и teamlead команды по трафику в Clickise",
+    image: "https://static.tildacdn.com/tild6565-3333-4435-b634-363534343039/photo.png",
+  },
+  {
+    name: "Антон Карпов",
+    role: "Креативный директор «Ёбидоёби»",
+    image: "https://static.tildacdn.com/tild3832-6332-4166-a436-373230373532/_.png",
+  },
+  {
+    name: "Антон Истомин",
+    role: "Маркетолог-практик с опытом 11+ лет. Автор проекта «ADSкий Яндекс Директ»",
+    image: "https://static.tildacdn.com/tild6433-3032-4538-b238-393964353865/_.png",
+  },
+  {
+    name: "Валерий Курземнек",
+    role: "Директор по маркетингу онлайн-университета «Зерокодер»",
+    image: "https://static.tildacdn.com/tild3639-6361-4934-b438-356564623166/_.png",
+  },
+  {
+    name: "Максим Попов",
+    role: "Селлер на маркетплейсах РФ, Узбекистана и Вьетнама с выручкой 700 млн+/месяц",
+    image: "https://static.tildacdn.com/tild3732-6165-4134-a262-616462616335/_.png",
+  },
+  {
+    name: "Кристина Строкань",
+    role: "Автор популярного TG канала «Курятник. Все о продвижении на маркетплейсах.»",
+    image: "https://static.tildacdn.com/tild3533-6238-4839-b132-363134643832/_.png",
+  },
+  {
+    name: "Ольга Маркина",
+    role: "Руководитель направления digital продаж в МегаФон таргет",
+    image: "https://static.tildacdn.com/tild3261-6434-4130-a366-633265313338/_.png",
+  },
+  {
+    name: "Тимур Меджидов",
+    role: "Руководитель производства контента, дизайна и ивентов Roistat",
+    image: "https://static.tildacdn.com/tild3662-3165-4535-b430-373964646633/photo.png",
+  },
+  {
+    name: "Тома Суворова",
+    role: "Школа продвижения ВКонтакте «Томат»",
+    image: "https://static.tildacdn.com/tild6266-3364-4239-a362-366563316563/photo.png",
+  },
+  {
+    name: "Дмитрий Ледовских",
+    role: "Эксперт по использованию нейросетей для бизнеса",
+    image: "https://static.tildacdn.com/tild3433-3934-4437-b261-663532646332/_.png",
+  },
+  {
+    name: "Дмитрий Гапоненко",
+    role: "Креативный директор Студии Чижова",
+    image: "https://static.tildacdn.com/tild3933-6132-4333-b039-343936623039/_.png",
+  },
+  {
+    name: "Александр Бушмакин",
+    role: "заместитель коммерческого директора, Спортс",
+    image: "https://static.tildacdn.com/tild3732-3963-4032-a538-653963633965/_.png",
+  },
+  {
+    name: "Влад Шевченко",
+    role: "Директор по цифровому маркетингу и продажам в 100балльном репетиторе",
+    image: "https://static.tildacdn.com/tild3236-6563-4938-b964-636566616536/_.png",
+  },
+  {
+    name: "Скоро в программе",
+    role: "Новые спикеры",
+    image: "https://static.tildacdn.com/tild6365-3036-4231-b339-386461386665/photo.png",
+  },
+];
+
+const toggleMenu = () => {
+  if (!menuButton || !menu) return;
+  const isOpen = menu.classList.toggle("site-header__drawer--open");
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+};
+
+const closeMenu = () => {
+  if (!menuButton || !menu) return;
+  menu.classList.remove("site-header__drawer--open");
+  menuButton.setAttribute("aria-expanded", "false");
+};
+
+menuButton?.addEventListener("click", toggleMenu);
+menu?.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+
+const openPartnerModal = () => {
+  if (!modal) return;
+  if (typeof modal.showModal === "function") {
+    modal.showModal();
+    document.body.classList.add("modal-open");
+  }
+};
+
+const closePartnerModal = () => {
+  if (!modal) return;
+  modal.close();
+  document.body.classList.remove("modal-open");
+};
+
+openModalButtons.forEach((button) => button.addEventListener("click", openPartnerModal));
+closeModalButton?.addEventListener("click", closePartnerModal);
+modal?.addEventListener("close", () => document.body.classList.remove("modal-open"));
+modal?.addEventListener("click", (event) => {
+  if (event.target === modal) closePartnerModal();
+});
+
+const getInitials = (name) => name
+  .trim()
+  .split(/\s+/)
+  .slice(0, 2)
+  .map((part) => part.charAt(0))
+  .join("");
+
+const renderSpeakers = () => {
+  if (!speakersGrid) return;
+
+  const fragment = document.createDocumentFragment();
+  speakers.forEach((speaker) => {
+    const card = document.createElement("article");
+    card.className = speaker.live ? "speaker-card speaker-card--live" : "speaker-card";
+
+    const image = document.createElement("img");
+    image.className = "speaker-card__photo";
+    image.src = speaker.image;
+    image.alt = speaker.name;
+    image.loading = "lazy";
+
+    const name = document.createElement("h3");
+    name.className = "speaker-card__name";
+    name.textContent = speaker.name;
+
+    const role = document.createElement("p");
+    role.className = "speaker-card__role";
+    role.textContent = speaker.role;
+
+    card.append(image, name, role);
+    fragment.append(card);
+  });
+
+  speakersGrid.replaceChildren(fragment);
+};
+
+renderSpeakers();
+
+const createProgramCard = (item) => {
+  const card = document.createElement("article");
+  card.className = "program-card";
+
+  const speaker = document.createElement("div");
+  speaker.className = "program-card__speaker";
+
+  if (item.speakerImage) {
+    const avatar = document.createElement("img");
+    avatar.className = "program-card__avatar";
+    avatar.src = item.speakerImage;
+    avatar.alt = item.speakerName || "";
+    speaker.append(avatar);
+  } else {
+    const placeholder = document.createElement("div");
+    placeholder.className = "program-card__avatar-placeholder";
+    placeholder.setAttribute("aria-hidden", "true");
+    placeholder.textContent = getInitials(item.speakerName || "C") || "C";
+    speaker.append(placeholder);
+  }
+
+  const speakerMeta = document.createElement("div");
+
+  if (item.speakerName) {
+    const name = document.createElement("div");
+    name.className = "program-card__speaker-name";
+    name.textContent = item.speakerName;
+    speakerMeta.append(name);
+  }
+
+  if (item.speakerDescription) {
+    const description = document.createElement("div");
+    description.className = "program-card__speaker-description";
+    description.textContent = item.speakerDescription;
+    speakerMeta.append(description);
+  }
+
+  speaker.append(speakerMeta);
+  card.append(speaker);
+
+  if (item.title) {
+    const title = document.createElement("div");
+    title.className = "program-card__title";
+    title.textContent = item.title;
+    card.append(title);
+  }
+
+  return card;
+};
+
+const renderProgramState = (message) => {
+  if (!programList) return;
+  programList.replaceChildren();
+  const state = document.createElement("div");
+  state.className = "program__state";
+  state.textContent = message;
+  programList.append(state);
+};
+
+const renderProgram = (schedule, activeHallId = schedule.halls?.[0]?.id) => {
+  if (!programTabs || !programList || !Array.isArray(schedule.halls)) return;
+  const activeHall = schedule.halls.find((hall) => hall.id === activeHallId) || schedule.halls[0];
+
+  programTabs.replaceChildren();
+  schedule.halls.forEach((hall) => {
+    const isActive = hall.id === activeHall.id;
+    const tab = document.createElement("button");
+    tab.className = "program__tab";
+    tab.type = "button";
+    tab.id = `program-tab-${hall.id}`;
+    tab.setAttribute("role", "tab");
+    tab.setAttribute("aria-controls", "program-panel");
+    tab.setAttribute("aria-selected", String(isActive));
+    tab.textContent = hall.name;
+    tab.addEventListener("click", () => renderProgram(schedule, hall.id));
+    programTabs.append(tab);
+  });
+
+  programList.replaceChildren();
+  programList.setAttribute("aria-labelledby", `program-tab-${activeHall.id}`);
+
+  if (!activeHall.items?.length) {
+    renderProgramState("Расписание скоро появится");
+    return;
+  }
+
+  activeHall.items.forEach((item) => {
+    if (item.type === "break") return;
+    programList.append(createProgramCard(item));
+  });
+};
+
+if (programTabs && programList) {
+  renderProgramState("Загружаем расписание...");
+  fetch("./assets/program-schedule.json")
+    .then((response) => {
+      if (!response.ok) throw new Error("schedule_request_failed");
+      return response.json();
+    })
+    .then((schedule) => renderProgram(schedule))
+    .catch(() => renderProgramState("Расписание скоро появится"));
+}
+
+featureAccordions.forEach((accordion) => {
+  const trigger = accordion.querySelector(".feature-card__trigger");
+  const panel = accordion.querySelector(".feature-card__panel");
+
+  trigger?.addEventListener("click", () => {
+    const isOpen = trigger.getAttribute("aria-expanded") === "true";
+    trigger.setAttribute("aria-expanded", String(!isOpen));
+    if (panel) panel.hidden = isOpen;
+  });
+});
+
+const pad = (value) => String(value).padStart(2, "0");
+
+const updateCountdown = () => {
+  countdowns.forEach((countdown) => {
+    const target = new Date(countdown.dataset.countdown).getTime();
+    const now = Date.now();
+    const diff = Math.max(0, target - now);
+    const days = Math.floor(diff / 86400000);
+    const hours = Math.floor((diff % 86400000) / 3600000);
+    const minutes = Math.floor((diff % 3600000) / 60000);
+    const seconds = Math.floor((diff % 60000) / 1000);
+
+    countdown.querySelector("[data-days]").textContent = pad(days);
+    countdown.querySelector("[data-hours]").textContent = pad(hours);
+    countdown.querySelector("[data-minutes]").textContent = pad(minutes);
+    countdown.querySelector("[data-seconds]").textContent = pad(seconds);
+  });
+};
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
