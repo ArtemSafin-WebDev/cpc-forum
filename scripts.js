@@ -486,8 +486,10 @@ featureAccordions.forEach((accordion) => {
 
   trigger?.addEventListener("click", () => {
     const isOpen = trigger.getAttribute("aria-expanded") === "true";
-    trigger.setAttribute("aria-expanded", String(!isOpen));
-    if (panel) panel.hidden = isOpen;
+    const nextOpen = !isOpen;
+    accordion.classList.toggle("is-open", nextOpen);
+    trigger.setAttribute("aria-expanded", String(nextOpen));
+    panel?.setAttribute("aria-hidden", String(isOpen));
   });
 });
 

@@ -138,78 +138,106 @@
           <h2 class="section__title" id="features-title">CPC.Forum – это</h2>
         </div>
         <div class="features__grid">
-          <article class="feature-card" data-accordion>
-            <h3 class="feature-card__heading">
-              <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-talks">
-                <span>Доклады 100+ спикеров</span>
-                <span class="feature-card__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="feature-card__panel" id="feature-talks" hidden>
-              <img class="feature-card__image" src="./assets/feature-talks.png" alt="">
-              <p class="feature-card__text">Максимум практики по Performance-маркетингу и работе с рекламными системами. Уникальные кейсы по Telegram Ads, Авито, Яндекс Директу, ВКонтакте и новым источникам трафика.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-accordion>
-            <h3 class="feature-card__heading">
-              <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-expo">
-                <span>Крупнейшая выставка digital-компаний</span>
-                <span class="feature-card__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="feature-card__panel" id="feature-expo" hidden>
-              <img class="feature-card__image" src="./assets/feature-expo.png" alt="">
-              <p class="feature-card__text">Масштабная экспозиция на 50+ стендов в самом центре Москвы. Здесь собраны сервисы, агентства и инструменты, с которыми удобно закрыть вопрос подрядчиков за один день.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-accordion>
-            <h3 class="feature-card__heading">
-              <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-awards">
-                <span>Премия CPC Awards</span>
-                <span class="feature-card__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="feature-card__panel" id="feature-awards" hidden>
-              <img class="feature-card__image" src="./assets/feature-awards.png" alt="">
-              <p class="feature-card__text">Главное событие года для тех, кто работает на результат. Мы отметим команды и сервисы, которые смогли адаптироваться к изменениям и показать выдающийся ROMI.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-accordion>
-            <h3 class="feature-card__heading">
-              <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-networking">
-                <span>Нетворкинг зоны</span>
-                <span class="feature-card__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="feature-card__panel" id="feature-networking" hidden>
-              <img class="feature-card__image" src="./assets/feature-networking.png" alt="">
-              <p class="feature-card__text">Специальные зоны для комфортного общения, знакомств и встреч с партнерами. Здесь 3000+ профессионалов обмениваются опытом и договариваются о новых проектах.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-accordion>
-            <h3 class="feature-card__heading">
-              <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-panel">
-                <span>Панельные дискуссии лидеров рынка</span>
-                <span class="feature-card__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="feature-card__panel" id="feature-panel" hidden>
-              <img class="feature-card__image" src="./assets/feature-panel.png" alt="">
-              <p class="feature-card__text">Честный разговор о том, куда уходит трафик и где лежат деньги в 2026 году. Лидеры рынка обсудят мультиплатформенность, устойчивость систем и рабочие источники роста.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-accordion>
-            <h3 class="feature-card__heading">
-              <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-afterparty">
-                <span>Легендарная afterparty</span>
-                <span class="feature-card__icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="feature-card__panel" id="feature-afterparty" hidden>
-              <img class="feature-card__image" src="./assets/feature-afterparty.png" alt="">
-              <p class="feature-card__text">Неформальная атмосфера, концерт, фуршет и возможность обсудить инсайды дня с топ-спикерами без галстуков. Лучшее завершение насыщенного дня форума.</p>
-            </div>
-          </article>
+          <div class="features__column">
+            <article class="feature-card" data-accordion>
+              <h3 class="feature-card__heading">
+                <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-talks">
+                  <span>Доклады 100+ спикеров</span>
+                  <span class="feature-card__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="feature-card__panel" id="feature-talks" aria-hidden="true">
+                <div class="feature-card__panel-inner">
+                  <div class="feature-card__content">
+                    <img class="feature-card__image" src="./assets/feature-talks.png" alt="">
+                    <p class="feature-card__text">Максимум практики по Performance-маркетингу и работе с рекламными системами. Уникальные кейсы по Telegram Ads, Авито, Яндекс Директу, ВКонтакте и новым источникам трафика.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="feature-card" data-accordion>
+              <h3 class="feature-card__heading">
+                <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-awards">
+                  <span>Премия CPC Awards</span>
+                  <span class="feature-card__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="feature-card__panel" id="feature-awards" aria-hidden="true">
+                <div class="feature-card__panel-inner">
+                  <div class="feature-card__content">
+                    <img class="feature-card__image" src="./assets/feature-awards.png" alt="">
+                    <p class="feature-card__text">Главное событие года для тех, кто работает на результат. Мы отметим команды и сервисы, которые смогли адаптироваться к изменениям и показать выдающийся ROMI.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="feature-card" data-accordion>
+              <h3 class="feature-card__heading">
+                <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-panel">
+                  <span>Панельные дискуссии лидеров рынка</span>
+                  <span class="feature-card__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="feature-card__panel" id="feature-panel" aria-hidden="true">
+                <div class="feature-card__panel-inner">
+                  <div class="feature-card__content">
+                    <img class="feature-card__image" src="./assets/feature-panel.png" alt="">
+                    <p class="feature-card__text">Честный разговор о том, куда уходит трафик и где лежат деньги в 2026 году. Лидеры рынка обсудят мультиплатформенность, устойчивость систем и рабочие источники роста.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="features__column">
+            <article class="feature-card" data-accordion>
+              <h3 class="feature-card__heading">
+                <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-expo">
+                  <span>Крупнейшая выставка digital-компаний</span>
+                  <span class="feature-card__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="feature-card__panel" id="feature-expo" aria-hidden="true">
+                <div class="feature-card__panel-inner">
+                  <div class="feature-card__content">
+                    <img class="feature-card__image" src="./assets/feature-expo.png" alt="">
+                    <p class="feature-card__text">Масштабная экспозиция на 50+ стендов в самом центре Москвы. Здесь собраны сервисы, агентства и инструменты, с которыми удобно закрыть вопрос подрядчиков за один день.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="feature-card" data-accordion>
+              <h3 class="feature-card__heading">
+                <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-networking">
+                  <span>Нетворкинг зоны</span>
+                  <span class="feature-card__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="feature-card__panel" id="feature-networking" aria-hidden="true">
+                <div class="feature-card__panel-inner">
+                  <div class="feature-card__content">
+                    <img class="feature-card__image" src="./assets/feature-networking.png" alt="">
+                    <p class="feature-card__text">Специальные зоны для комфортного общения, знакомств и встреч с партнерами. Здесь 3000+ профессионалов обмениваются опытом и договариваются о новых проектах.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="feature-card" data-accordion>
+              <h3 class="feature-card__heading">
+                <button class="feature-card__trigger" type="button" aria-expanded="false" aria-controls="feature-afterparty">
+                  <span>Легендарная afterparty</span>
+                  <span class="feature-card__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="feature-card__panel" id="feature-afterparty" aria-hidden="true">
+                <div class="feature-card__panel-inner">
+                  <div class="feature-card__content">
+                    <img class="feature-card__image" src="./assets/feature-afterparty.png" alt="">
+                    <p class="feature-card__text">Неформальная атмосфера, концерт, фуршет и возможность обсудить инсайды дня с топ-спикерами без галстуков. Лучшее завершение насыщенного дня форума.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 

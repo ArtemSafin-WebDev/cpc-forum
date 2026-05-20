@@ -1,0 +1,625 @@
+- generic [active] [ref=e1]:
+  - banner:
+    - generic [ref=e2]:
+      - link "CPC Forum" [ref=e3] [cursor=pointer]:
+        - /url: "#top"
+        - img "CPC Forum Moscow" [ref=e4]
+        - generic [ref=e5]: ex
+        - img "TgConf" [ref=e6]
+      - button "Открыть меню" [ref=e7]
+    - generic:
+      - link "CPC.FORUM":
+        - /url: "#top"
+      - link "СПИКЕРЫ":
+        - /url: "#speakers"
+      - link "МЕСТО ПРОВЕДЕНИЯ":
+        - /url: "#venue"
+      - button "Стать партнером"
+      - link "Приобрести билет":
+        - /url: https://qtickets.ru/event/217252
+  - main [ref=e10]:
+    - region "Форум про performance-маркетинг и рекламные системы Как это было в 2025" [ref=e11]:
+      - iframe [ref=e13]:
+        
+      - generic [ref=e15]:
+        - heading "Форум про performance-маркетинг и рекламные системы Как это было в 2025" [level=1] [ref=e16]:
+          - generic [ref=e17]: Форум про performance-маркетинг
+          - generic [ref=e18]:
+            - text: и рекламные системы
+            - link "Как это было в 2025" [ref=e19] [cursor=pointer]:
+              - /url: "#gallery"
+              - generic [ref=e21]:
+                - text: Как это было
+                - text: в 2025
+        - generic [ref=e22]: 19 июня 2026 • Конгресс-центр ЦМТ • Москва
+        - generic [ref=e23]:
+          - link "Приобрести билет" [ref=e24] [cursor=pointer]:
+            - /url: https://qtickets.ru/event/217252
+            - generic [ref=e26]: Приобрести билет
+          - link "Смотреть программу" [ref=e27] [cursor=pointer]:
+            - /url: "#program"
+        - generic [ref=e28]:
+          - generic [ref=e29]:
+            - term [ref=e30]: 3000+
+            - definition [ref=e31]: участников
+          - generic [ref=e32]:
+            - term [ref=e33]: 100+
+            - definition [ref=e34]: спикеров
+          - generic [ref=e35]:
+            - term [ref=e36]: 50+
+            - definition [ref=e37]: партнеров
+        - generic "Спикеры форума" [ref=e38]
+    - region "Обращение организатора" [ref=e39]:
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - heading "Обращение организатора" [level=2] [ref=e42]:
+            - generic [ref=e43]: Обращение
+            - generic [ref=e44]: организатора
+          - generic [ref=e45]:
+            - paragraph [ref=e46]: Несколько лет подряд мы организовывали TgConf - крупнейшую конференцию по трафику и продажам в Telegram. Это был концентрат кейсов, инсайдов и талантливых специалистов в одном месте.
+            - paragraph [ref=e47]: С октября прошлого года мы понимали, что маркетинг в РФ изменится и закрывать все задачи бизнеса в рамках одной лишь площадки уже невозможно. Именно поэтому TgConf расширяется до формата CPC.Forum, чтобы говорить о performance-маркетинге в целом.
+            - paragraph [ref=e48]: Если вам важно понимать, как масштабироваться в новых условиях, приглашаю на CPC.Forum. Здесь вы найдете ответы.
+        - img "Марат Шайхетдинов" [ref=e49]
+    - region "CPC.Forum – это" [ref=e50]:
+      - heading "CPC.Forum – это" [level=2] [ref=e52]
+      - generic [ref=e53]:
+        - article [ref=e54]:
+          - heading "Доклады 100+ спикеров" [level=3] [ref=e55]:
+            - button "Доклады 100+ спикеров" [ref=e56] [cursor=pointer]:
+              - generic [ref=e57]: Доклады 100+ спикеров
+        - article [ref=e59]:
+          - heading "Крупнейшая выставка digital-компаний" [level=3] [ref=e60]:
+            - button "Крупнейшая выставка digital-компаний" [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]: Крупнейшая выставка digital-компаний
+        - article [ref=e64]:
+          - heading "Премия CPC Awards" [level=3] [ref=e65]:
+            - button "Премия CPC Awards" [ref=e66] [cursor=pointer]:
+              - generic [ref=e67]: Премия CPC Awards
+        - article [ref=e69]:
+          - heading "Нетворкинг зоны" [level=3] [ref=e70]:
+            - button "Нетворкинг зоны" [ref=e71] [cursor=pointer]:
+              - generic [ref=e72]: Нетворкинг зоны
+        - article [ref=e74]:
+          - heading "Панельные дискуссии лидеров рынка" [level=3] [ref=e75]:
+            - button "Панельные дискуссии лидеров рынка" [ref=e76] [cursor=pointer]:
+              - generic [ref=e77]: Панельные дискуссии лидеров рынка
+        - article [ref=e79]:
+          - heading "Легендарная afterparty" [level=3] [ref=e80]:
+            - button "Легендарная afterparty" [ref=e81] [cursor=pointer]:
+              - generic [ref=e82]: Легендарная afterparty
+    - generic [ref=e85]:
+      - generic [ref=e86]: Telegram Ads • Посевы • Avito реклама • OZON performance • VK реклама • Яндекс Директ • Реклама в MAX • Rutube • DOOH • Инфлюенс реклама • И другие •
+      - generic [ref=e87]: Telegram Ads • Посевы • Avito реклама • OZON performance • VK реклама • Яндекс Директ • Реклама в MAX • Rutube • DOOH • Инфлюенс реклама • И другие •
+    - region "Спикеры 2026 года" [ref=e88]:
+      - generic [ref=e89]:
+        - heading "Спикеры 2026 года" [level=2] [ref=e91]:
+          - generic [ref=e92]: Спикеры
+          - generic [ref=e93]: 2026 года
+        - paragraph [ref=e94]: Спикеры конференции — это практикующие специалисты, основатели проектов и лидеры мнений, чей профессионализм подтверждён программным комитетом CPC.Forum.
+      - generic [ref=e95]:
+        - article [ref=e96]:
+          - img "Ксения Собчак" [ref=e97]
+          - heading "Ксения Собчак" [level=3] [ref=e98]
+          - paragraph [ref=e99]: Журналист и телеведущая
+        - article [ref=e100]:
+          - img "Джон Россман" [ref=e101]
+          - heading "Джон Россман" [level=3] [ref=e102]
+          - paragraph [ref=e103]: ex Топ менеджер Amazon
+          - text: LIVE ИЗ США
+        - article [ref=e104]:
+          - img "Марат Шайхетдинов" [ref=e105]
+          - heading "Марат Шайхетдинов" [level=3] [ref=e106]
+          - paragraph [ref=e107]: Основатель Clickise, TgConf и CPC Forum
+        - article [ref=e108]:
+          - img "Максим Спиридонов" [ref=e109]
+          - heading "Максим Спиридонов" [level=3] [ref=e110]
+          - paragraph [ref=e111]: Основатель платформы Нетология, серийный технологический предприниматель с опытом 20+ лет
+        - article [ref=e112]:
+          - img "Антон Ланцов" [ref=e113]
+          - heading "Антон Ланцов" [level=3] [ref=e114]
+          - paragraph [ref=e115]: Автор Telegram-Канала Рыжий М.
+        - article [ref=e116]:
+          - img "Георгий Лобушкин" [ref=e117]
+          - heading "Георгий Лобушкин" [level=3] [ref=e118]
+          - paragraph [ref=e119]: Медиаменеджер, автор канала Лобушкин, Лобушкин молнит и шоу ВлобушкинЪ
+        - article [ref=e120]:
+          - img "Артем Цветков" [ref=e121]
+          - heading "Артем Цветков" [level=3] [ref=e122]
+          - paragraph [ref=e123]: Коммерческий директор «Нескучные Финансы»
+        - article [ref=e124]:
+          - img "Алексей Успешный" [ref=e125]
+          - heading "Алексей Успешный" [level=3] [ref=e126]
+          - paragraph [ref=e127]: Совладелец постинга AnyPost
+        - article [ref=e128]:
+          - img "Феликс Зинатуллин" [ref=e129]
+          - heading "Феликс Зинатуллин" [level=3] [ref=e130]
+          - paragraph [ref=e131]: СЕО Церебро Таргет
+        - article [ref=e132]:
+          - img "Антон Петроченков" [ref=e133]
+          - heading "Антон Петроченков" [level=3] [ref=e134]
+          - paragraph [ref=e135]: CEO Convert Monster. 1500+ проектов.
+        - article [ref=e136]:
+          - img "Ксения Баушева" [ref=e137]
+          - heading "Ксения Баушева" [level=3] [ref=e138]
+          - paragraph [ref=e139]: Руководитель блока внешних коммуникаций сети каналов Новости Москвы
+        - article [ref=e140]:
+          - img "Олег Егоров" [ref=e141]
+          - heading "Олег Егоров" [level=3] [ref=e142]
+          - paragraph [ref=e143]: CMO Flowwow
+        - article [ref=e144]:
+          - img "Денис Сметнёв" [ref=e145]
+          - heading "Денис Сметнёв" [level=3] [ref=e146]
+          - paragraph [ref=e147]: сооснователь Skyeng & маркетингового агентства uForce, академический директор магистратуры Бизнес-школы МФТИ
+        - article [ref=e148]:
+          - img "Алёна Руменко" [ref=e149]
+          - heading "Алёна Руменко" [level=3] [ref=e150]
+          - paragraph [ref=e151]: Менеджер YouTube-канала Skyeng
+        - article [ref=e152]:
+          - img "Виктория Гузенко" [ref=e153]
+          - heading "Виктория Гузенко" [level=3] [ref=e154]
+          - paragraph [ref=e155]: Руководитель SMM&IM в Купере
+        - article [ref=e156]:
+          - img "Лиза Филатова" [ref=e157]
+          - heading "Лиза Филатова" [level=3] [ref=e158]
+          - paragraph [ref=e159]: Старший менеджер по инфлюенс маркетингу
+        - article [ref=e160]:
+          - img "Артур Саркисян" [ref=e161]
+          - heading "Артур Саркисян" [level=3] [ref=e162]
+          - paragraph [ref=e163]: Генеральный директор Calltouch
+        - article [ref=e164]:
+          - img "Никита Зорин" [ref=e165]
+          - heading "Никита Зорин" [level=3] [ref=e166]
+          - paragraph [ref=e167]: Директор по операционному маркетингу RUTUBE и PREMIER
+        - article [ref=e168]:
+          - img "Антон Попов" [ref=e169]
+          - heading "Антон Попов" [level=3] [ref=e170]
+          - paragraph [ref=e171]: Руководитель направления по работе с блогерами, Яндекс Реклама
+        - article [ref=e172]:
+          - img "Мария Опритова" [ref=e173]
+          - heading "Мария Опритова" [level=3] [ref=e174]
+          - paragraph [ref=e175]: Руководитель продукта Яндекс Ритм
+        - article [ref=e176]:
+          - img "Алексей Дощинский" [ref=e177]
+          - heading "Алексей Дощинский" [level=3] [ref=e178]
+          - paragraph [ref=e179]: CPO Teleport.ru. Эксперт по аналитике и автоматизации контента и рекламы
+        - article [ref=e180]:
+          - img "Семён Гадаев" [ref=e181]
+          - heading "Семён Гадаев" [level=3] [ref=e182]
+          - paragraph [ref=e183]: Заместитель руководителя отдела маркетинга компании Salebot
+        - article [ref=e184]:
+          - img "Валентин Панченко" [ref=e185]
+          - heading "Валентин Панченко" [level=3] [ref=e186]
+          - paragraph [ref=e187]: Head of Digital Marketing в «Медиалогии»
+        - article [ref=e188]:
+          - img "Анастасия Девятых" [ref=e189]
+          - heading "Анастасия Девятых" [level=3] [ref=e190]
+          - paragraph [ref=e191]: СМО Lapochka Drinks
+        - article [ref=e192]:
+          - img "Дарья Щурик" [ref=e193]
+          - heading "Дарья Щурик" [level=3] [ref=e194]
+          - paragraph [ref=e195]: Ex Product Owner Revolut / Head of Product Ozon Global
+        - article [ref=e196]:
+          - img "Кирилл Жаворонков" [ref=e197]
+          - heading "Кирилл Жаворонков" [level=3] [ref=e198]
+          - paragraph [ref=e199]: ex-СМО Skillbox // Geekbrains // Ситимобил // Сбер
+        - article [ref=e200]:
+          - img "Евгений Чудов" [ref=e201]
+          - heading "Евгений Чудов" [level=3] [ref=e202]
+          - paragraph [ref=e203]: MAX-каналы с аудиторией 1,6 млн+ подписчиков
+        - article [ref=e204]:
+          - img "Ильяна Левина" [ref=e205]
+          - heading "Ильяна Левина" [level=3] [ref=e206]
+          - paragraph [ref=e207]: Стратегический партнер международной компании МЕТТА
+        - article [ref=e208]:
+          - img "Александр Адов" [ref=e209]
+          - heading "Александр Адов" [level=3] [ref=e210]
+          - paragraph [ref=e211]: Руководитель отдела развития отношений Publish media
+        - article [ref=e212]:
+          - img "Юлия Костина" [ref=e213]
+          - heading "Юлия Костина" [level=3] [ref=e214]
+          - paragraph [ref=e215]: Руководитель направления перфоманс-маркетинга в финансовом маркетплейсе Сравни
+        - article [ref=e216]:
+          - img "Борис Синдянкин" [ref=e217]
+          - heading "Борис Синдянкин" [level=3] [ref=e218]
+          - paragraph [ref=e219]: 8 лет опыта в контекстной рекламе. Автор канала «Несносный Дед Pro — Яндекс Директ»
+        - article [ref=e220]:
+          - img "Владимир Сургай" [ref=e221]
+          - heading "Владимир Сургай" [level=3] [ref=e222]
+          - paragraph [ref=e223]: Приглашенный преподаватель ВШЭ по digital-маркетингу. Собрал коммьюнити из 6000 маркетологов
+        - article [ref=e224]:
+          - img "Никита Катасонов" [ref=e225]
+          - heading "Никита Катасонов" [level=3] [ref=e226]
+          - paragraph [ref=e227]: Эксперт по контекстной рекламе, аналитике, performance-маркетингу
+        - article [ref=e228]:
+          - img "Сергей Стрелкин" [ref=e229]
+          - heading "Сергей Стрелкин" [level=3] [ref=e230]
+          - paragraph [ref=e231]: CEO Oohdesk
+        - article [ref=e232]:
+          - img "Максим Оганов" [ref=e233]
+          - heading "Максим Оганов" [level=3] [ref=e234]
+          - paragraph [ref=e235]: Основатель агентства Oganov.Digital, ментор агентств, автор подкаста «Прибыльный digital»
+        - article [ref=e236]:
+          - img "Олег Шестаков" [ref=e237]
+          - heading "Олег Шестаков" [level=3] [ref=e238]
+          - paragraph [ref=e239]: Founder & CEO Rush Agency
+        - article [ref=e240]:
+          - img "Дмитрий Негодин" [ref=e241]
+          - heading "Дмитрий Негодин" [level=3] [ref=e242]
+          - paragraph [ref=e243]: Head of platform TGCast Аналитика
+        - article [ref=e244]:
+          - img "Иван Ларцев" [ref=e245]
+          - heading "Иван Ларцев" [level=3] [ref=e246]
+          - paragraph [ref=e247]: Предприниматель, основатель платформы B2BHELP. Эксперт по Авито с 2015 г.
+        - article [ref=e248]:
+          - img "Владимир Лоцманов" [ref=e249]
+          - heading "Владимир Лоцманов" [level=3] [ref=e250]
+          - paragraph [ref=e251]: Маркетолог-практик, автор стратегий многих российских компаний и брендов
+        - article [ref=e252]:
+          - img "Дмитрий Форман" [ref=e253]
+          - heading "Дмитрий Форман" [level=3] [ref=e254]
+          - paragraph [ref=e255]: Digital-директор компании «Самолёт»
+        - article [ref=e256]:
+          - img "Анна Борисова" [ref=e257]
+          - heading "Анна Борисова" [level=3] [ref=e258]
+          - paragraph [ref=e259]: Автор ТГ-канала «Есть контакт» и основатель агентства AB Comm по подбору креативных специалистов
+        - article [ref=e260]:
+          - img "Светлана Сугацкая" [ref=e261]
+          - heading "Светлана Сугацкая" [level=3] [ref=e262]
+          - paragraph [ref=e263]: Директор по маркетингу «Глобал Дент»
+        - article [ref=e264]:
+          - img "Антон Власов" [ref=e265]
+          - heading "Антон Власов" [level=3] [ref=e266]
+          - paragraph [ref=e267]: co-founder клуба директоров агентств Галера и агентства «Белый Квадрат»
+        - article [ref=e268]:
+          - img "Влад Силантьев" [ref=e269]
+          - heading "Влад Силантьев" [level=3] [ref=e270]
+          - paragraph [ref=e271]: Со-владелец Telescope и Clickise
+        - article [ref=e272]:
+          - img "Анна Иванова" [ref=e273]
+          - heading "Анна Иванова" [level=3] [ref=e274]
+          - paragraph [ref=e275]: Таргетолог и teamlead команды по трафику в Clickise
+        - article [ref=e276]:
+          - img "Антон Карпов" [ref=e277]
+          - heading "Антон Карпов" [level=3] [ref=e278]
+          - paragraph [ref=e279]: Креативный директор «Ёбидоёби»
+        - article [ref=e280]:
+          - img "Антон Истомин" [ref=e281]
+          - heading "Антон Истомин" [level=3] [ref=e282]
+          - paragraph [ref=e283]: Маркетолог-практик с опытом 11+ лет. Автор проекта «ADSкий Яндекс Директ»
+        - article [ref=e284]:
+          - img "Валерий Курземнек" [ref=e285]
+          - heading "Валерий Курземнек" [level=3] [ref=e286]
+          - paragraph [ref=e287]: Директор по маркетингу онлайн-университета «Зерокодер»
+        - article [ref=e288]:
+          - img "Максим Попов" [ref=e289]
+          - heading "Максим Попов" [level=3] [ref=e290]
+          - paragraph [ref=e291]: Селлер на маркетплейсах РФ, Узбекистана и Вьетнама с выручкой 700 млн+/месяц
+        - article [ref=e292]:
+          - img "Кристина Строкань" [ref=e293]
+          - heading "Кристина Строкань" [level=3] [ref=e294]
+          - paragraph [ref=e295]: Автор популярного TG канала «Курятник. Все о продвижении на маркетплейсах.»
+        - article [ref=e296]:
+          - img "Ольга Маркина" [ref=e297]
+          - heading "Ольга Маркина" [level=3] [ref=e298]
+          - paragraph [ref=e299]: Руководитель направления digital продаж в МегаФон таргет
+        - article [ref=e300]:
+          - img "Тимур Меджидов" [ref=e301]
+          - heading "Тимур Меджидов" [level=3] [ref=e302]
+          - paragraph [ref=e303]: Руководитель производства контента, дизайна и ивентов Roistat
+        - article [ref=e304]:
+          - img "Тома Суворова" [ref=e305]
+          - heading "Тома Суворова" [level=3] [ref=e306]
+          - paragraph [ref=e307]: Школа продвижения ВКонтакте «Томат»
+        - article [ref=e308]:
+          - img "Дмитрий Ледовских" [ref=e309]
+          - heading "Дмитрий Ледовских" [level=3] [ref=e310]
+          - paragraph [ref=e311]: Эксперт по использованию нейросетей для бизнеса
+        - article [ref=e312]:
+          - img "Дмитрий Гапоненко" [ref=e313]
+          - heading "Дмитрий Гапоненко" [level=3] [ref=e314]
+          - paragraph [ref=e315]: Креативный директор Студии Чижова
+        - article [ref=e316]:
+          - img "Александр Бушмакин" [ref=e317]
+          - heading "Александр Бушмакин" [level=3] [ref=e318]
+          - paragraph [ref=e319]: заместитель коммерческого директора, Спортс
+        - article [ref=e320]:
+          - img "Влад Шевченко" [ref=e321]
+          - heading "Влад Шевченко" [level=3] [ref=e322]
+          - paragraph [ref=e323]: Директор по цифровому маркетингу и продажам в 100балльном репетиторе
+        - article [ref=e324]:
+          - img "Скоро в программе" [ref=e325]
+          - heading "Скоро в программе" [level=3] [ref=e326]
+          - paragraph [ref=e327]: Новые спикеры
+    - region "Программа" [ref=e328]:
+      - generic [ref=e329]:
+        - heading "Программа" [level=2] [ref=e330]
+        - tablist "Программа по залам" [ref=e331]:
+          - tab "Зал 1" [selected] [ref=e332] [cursor=pointer]
+          - tab "Зал 2" [ref=e333] [cursor=pointer]
+          - tab "Малый зал" [ref=e334] [cursor=pointer]
+        - tabpanel "Зал 1" [ref=e335]:
+          - article [ref=e336]:
+            - generic [ref=e337]:
+              - img "Дмитрий Форман" [ref=e338]
+              - generic [ref=e339]:
+                - generic [ref=e340]: Дмитрий Форман
+                - generic [ref=e341]: Digital-директор компании «Самолёт»
+            - generic [ref=e342]: "Конец эры лидогенерации: что делать, когда заявок много, а продаж нет"
+          - article [ref=e343]:
+            - generic [ref=e344]:
+              - img "Антон Карпов" [ref=e345]
+              - generic [ref=e346]:
+                - generic [ref=e347]: Антон Карпов
+                - generic [ref=e348]: Креативный директор «Ёбидоёби»
+            - generic [ref=e349]: "Перфоманс или медийка: как Ёбидоёби соблюдает баланс"
+          - article [ref=e350]:
+            - generic [ref=e351]:
+              - img "Артём Цветков" [ref=e352]
+              - generic [ref=e353]:
+                - generic [ref=e354]: Артём Цветков
+                - generic [ref=e355]: Коммерческий директор «Нескучные Финансы»
+            - generic [ref=e356]: Линия боевого соприкосновения маркетинга 2026
+          - article [ref=e357]:
+            - generic [ref=e358]:
+              - img "Олег Егоров" [ref=e359]
+              - generic [ref=e360]:
+                - generic [ref=e361]: Олег Егоров
+                - generic [ref=e362]: CMO Flowwow
+            - generic [ref=e363]: "Как привлекать клиентов бизнесу с низкой частотой покупок: опыт Flowwow"
+          - article [ref=e364]:
+            - generic [ref=e365]:
+              - img "Алёна Руменко" [ref=e366]
+              - generic [ref=e367]:
+                - generic [ref=e368]: Алёна Руменко
+                - generic [ref=e369]: Менеджер YouTube-канала Skyeng
+            - generic [ref=e370]: Как Skyeng перестроил трафик после блокировок YouTube и нашёл новую точку роста
+          - article [ref=e371]:
+            - generic [ref=e372]:
+              - img "Никита Зорин" [ref=e373]
+              - generic [ref=e374]:
+                - generic [ref=e375]: Никита Зорин
+                - generic [ref=e376]: Директор по операционному маркетингу RUTUBE и PREMIER
+            - generic [ref=e377]: Бизнес онлайн-кинотеатров и martech в работе с аудиторией
+          - article [ref=e378]:
+            - generic [ref=e379]:
+              - img "Виктория Гузенко" [ref=e380]
+              - generic [ref=e381]:
+                - generic [ref=e382]: Виктория Гузенко
+                - generic [ref=e383]: Руководитель SMM&IM в Купере
+            - generic [ref=e384]: "История успеха: виральный проект Купера и артиста Sqwoz Bab"
+          - article [ref=e385]:
+            - generic [ref=e386]:
+              - img "Мария Опритова" [ref=e387]
+              - generic [ref=e388]:
+                - generic [ref=e389]: Мария Опритова
+                - generic [ref=e390]: Руководитель продукта Яндекс Ритм
+            - generic [ref=e391]: "Монетизация контента за пределами блога: как Яндекс Ритм помогает находить новую аудиторию и зарабатывать"
+          - article [ref=e392]:
+            - generic [ref=e393]:
+              - img "Анастасия Девятых" [ref=e394]
+              - generic [ref=e395]:
+                - generic [ref=e396]: Анастасия Девятых
+                - generic [ref=e397]: CMO Lapochka Drinks
+            - generic [ref=e398]: Тема уточняется
+          - article [ref=e399]:
+            - generic [ref=e400]:
+              - img "Ильяна Левина" [ref=e401]
+              - generic [ref=e402]:
+                - generic [ref=e403]: Ильяна Левина
+                - generic [ref=e404]: Стратегический партнер международной компании МЕТТА
+            - generic [ref=e405]: "Тренды интернет-маркетинга 2026: главное из 100+ российских и международных исследований про продвижение бизнеса"
+          - article [ref=e406]:
+            - generic [ref=e407]:
+              - img "Светлана Сугацкая" [ref=e408]
+              - generic [ref=e409]:
+                - generic [ref=e410]: Светлана Сугацкая
+                - generic [ref=e411]: Директор по маркетингу «Глобал Дент»
+            - generic [ref=e412]: Как использовать лимитированные коллекции в стандартных продуктовых линейках и увеличивать узнаваемость бренда и продажи на 30%. Кейс GlobalWhite
+          - article [ref=e413]:
+            - generic [ref=e414]:
+              - img "Юлия Костина" [ref=e415]
+              - generic [ref=e416]:
+                - generic [ref=e417]: Юлия Костина
+                - generic [ref=e418]: Руководитель направления перфоманс-маркетинга в финансовом маркетплейсе Сравни
+            - generic [ref=e419]: "Перфоманс-маркетинг как система роста: от сегментации к бизнес-результату"
+          - article [ref=e420]:
+            - generic [ref=e421]:
+              - img "Ольга Маркина" [ref=e422]
+              - generic [ref=e423]:
+                - generic [ref=e424]: Ольга Маркина
+                - generic [ref=e425]: Руководитель направления рекламных проектов, МегаФон ПроБизнес
+            - generic [ref=e426]: Омниканальный подход в продвижении
+          - article [ref=e427]:
+            - generic [ref=e428]:
+              - img "Кирилл Жаворонков" [ref=e429]
+              - generic [ref=e430]:
+                - generic [ref=e431]: Кирилл Жаворонков
+                - generic [ref=e432]: ex-CMO Skillbox, GeekBrains, Ситимобил, Сбер
+            - generic [ref=e433]: Продвижение бизнеса через присутствие в среде обитания ваших клиентов
+          - article [ref=e434]:
+            - generic [ref=e435]:
+              - img "Валерий Курземнек" [ref=e436]
+              - generic [ref=e437]:
+                - generic [ref=e438]: Валерий Курземнек
+                - generic [ref=e439]: Директор по маркетингу онлайн-университета «Зерокодер»
+            - generic [ref=e440]: Тема уточняется
+          - article [ref=e441]:
+            - generic [ref=e442]:
+              - img "Денис Сметнёв" [ref=e443]
+              - generic [ref=e444]:
+                - generic [ref=e445]: Денис Сметнёв
+                - generic [ref=e446]: Сооснователь Skyeng и маркетингового агентства uForce, академический директор магистратуры Бизнес-школы МФТИ
+            - generic [ref=e447]: Инструменты, которые стали возможны благодаря AI
+          - article [ref=e448]:
+            - generic [ref=e449]:
+              - generic [ref=e450]: Су
+              - generic [ref=e452]: Спикер уточняется
+            - generic [ref=e453]: Тема уточняется
+          - article [ref=e454]:
+            - generic [ref=e455]:
+              - generic [ref=e456]: Су
+              - generic [ref=e458]: Спикер уточняется
+            - generic [ref=e459]: Тема уточняется
+          - article [ref=e460]:
+            - generic [ref=e461]:
+              - generic [ref=e462]: Су
+              - generic [ref=e464]: Спикер уточняется
+            - generic [ref=e465]: Тема уточняется
+    - region "Как это было в 2025" [ref=e466]:
+      - heading "Как это было в 2025" [level=2] [ref=e467]
+      - generic "Фото TGConf 2025" [ref=e468]:
+        - img "TGConf 2025" [ref=e469]
+        - img "TGConf 2025" [ref=e470]
+        - img "TGConf 2025" [ref=e471]
+        - img "TGConf 2025" [ref=e472]
+        - img "TGConf 2025" [ref=e473]
+        - img "TGConf 2025" [ref=e474]
+        - img "TGConf 2025" [ref=e475]
+        - img "TGConf 2025" [ref=e476]
+        - img "TGConf 2025" [ref=e477]
+        - img "TGConf 2025" [ref=e478]
+        - img "TGConf 2025" [ref=e479]
+        - img "TGConf 2025" [ref=e480]
+        - img "TGConf 2025" [ref=e481]
+        - img "TGConf 2025" [ref=e482]
+        - img "TGConf 2025" [ref=e483]
+    - region "Выберите свой билет" [ref=e484]:
+      - heading "Выберите свой билет" [level=2] [ref=e486]:
+        - generic [ref=e487]: Выберите
+        - generic [ref=e488]: свой билет
+      - generic [ref=e489]:
+        - article [ref=e490]:
+          - heading "Standard" [level=3] [ref=e491]
+          - generic [ref=e492]:
+            - generic [ref=e493]: 13 990 ₽
+            - generic [ref=e494]:
+              - text: с 26 мая
+              - text: 17 990 ₽
+          - list [ref=e495]:
+            - listitem [ref=e496]: ✣ Посещение конференции
+            - listitem [ref=e497]: ✣ Посещение выставки компаний
+            - listitem [ref=e498]: ✣ Доступ к нетворкинг-чату
+            - listitem [ref=e499]: ✣ Записи выступлений
+            - listitem [ref=e500]: ✣ Нетворкинг-зона
+          - link "Приобрести билет" [ref=e501] [cursor=pointer]:
+            - /url: https://qtickets.ru/event/217252
+        - article [ref=e502]:
+          - generic [ref=e503]: популярный
+          - heading "Business" [level=3] [ref=e504]
+          - generic [ref=e505]:
+            - generic [ref=e506]: 22 990 ₽
+            - generic [ref=e507]:
+              - text: с 26 мая
+              - text: 27 990 ₽
+          - list [ref=e508]:
+            - listitem [ref=e509]: Все опции билета Standard
+            - listitem [ref=e510]: ✣ Доступ к залу с хедлайнерами и политиками
+            - listitem [ref=e511]: ✣ 4-10 ряды в залах
+          - link "Приобрести билет" [ref=e512] [cursor=pointer]:
+            - /url: https://qtickets.ru/event/217252
+        - article [ref=e513]:
+          - heading "VIP" [level=3] [ref=e514]
+          - generic [ref=e515]:
+            - generic [ref=e516]: 49 990 ₽
+            - generic [ref=e517]:
+              - text: с 26 мая
+              - text: 59 990 ₽
+          - list [ref=e518]:
+            - listitem [ref=e519]: Все опции билета Business
+            - listitem [ref=e520]: ✣ VIP-регистрация без очереди
+            - listitem [ref=e521]: ✣ 1-3 ряды в залах
+            - listitem [ref=e522]: ✣ Зона с premium-фуршетом
+            - listitem [ref=e523]: ✣ Закрытое VIP-Afterparty
+          - link "Приобрести билет" [ref=e524] [cursor=pointer]:
+            - /url: https://qtickets.ru/event/217252
+      - generic "До повышения цен осталось" [ref=e525]:
+        - generic [ref=e526]:
+          - text: До повышения
+          - text: "цен осталось:"
+        - generic [ref=e527]:
+          - generic [ref=e528]:
+            - generic [ref=e529]: "05"
+            - generic [ref=e530]: дня
+          - generic [ref=e531]:
+            - generic [ref=e532]: "10"
+            - generic [ref=e533]: часа
+          - generic [ref=e534]:
+            - generic [ref=e535]: "02"
+            - generic [ref=e536]: минут
+          - generic [ref=e537]:
+            - generic [ref=e538]: "54"
+            - generic [ref=e539]: секунда
+        - link "Приобрести билет" [ref=e540] [cursor=pointer]:
+          - /url: https://qtickets.ru/event/217252
+          - generic [ref=e542]: Приобрести билет
+    - region "Отзывы как это было" [ref=e543]:
+      - heading "Отзывы как это было" [level=2] [ref=e545]
+      - generic "Отзывы участников" [ref=e546]:
+        - article [ref=e547]:
+          - heading "Антон Попов" [level=3] [ref=e548]
+          - paragraph [ref=e549]: Яндекс Реклама
+          - paragraph [ref=e550]: Конференция собрала сильных лидеров рынка и вовлеченную, профессиональную аудиторию. Было ценно обсудить практические кейсы и обменяться опытом.
+        - article [ref=e551]:
+          - heading "Ольга Младенцева" [level=3] [ref=e552]
+          - paragraph [ref=e553]: DAO Agency
+          - paragraph [ref=e554]: Спасибо вам большое за приглашение. Все было супер, организация и тайминг - отдельный респект.
+        - article [ref=e555]:
+          - heading "Дмитрий Форман" [level=3] [ref=e556]
+          - paragraph [ref=e557]: Digital Director Самолет
+          - paragraph [ref=e558]: Яркое и полезное мероприятие, релевантное большинству рекламодателей. Отдельно отмечу офф-рекорд программу и нетворкинг.
+        - article [ref=e559]:
+          - heading "Булат Загидуллин" [level=3] [ref=e560]
+          - paragraph [ref=e561]: 100Бальный репетитор
+          - paragraph [ref=e562]: Организация на высоком уровне, доклады по делу, много практических кейсов и реальных цифр. Уже жду следующий форум.
+    - region "Организатор форума" [ref=e563]:
+      - generic [ref=e564]:
+        - heading "Организатор форума" [level=2] [ref=e565]:
+          - generic [ref=e566]: Организатор
+          - generic [ref=e567]: форума
+        - generic [ref=e568]:
+          - img "Clickise" [ref=e569]
+          - paragraph [ref=e570]: Агентство полного цикла по запуску и масштабированию рекламы в Telegram Ads, Авито, Яндекс и ВКонтакте.
+          - paragraph [ref=e571]: Организаторы крупнейшей конференции по трафику и продажам в Telegram.
+    - region "Интерактивная карта" [ref=e572]:
+      - heading "Интерактивная карта" [level=2] [ref=e573]
+      - iframe [ref=e575]
+    - region "Инфопартнеры" [ref=e576]:
+      - generic [ref=e577]:
+        - heading "Инфопартнеры" [level=2] [ref=e578]
+        - button "Стать партнером" [ref=e579] [cursor=pointer]
+      - generic [ref=e580]:
+        - img "Advertronic" [ref=e581]
+        - img "CPA Exchange" [ref=e582]
+        - img "Demis Group" [ref=e583]
+        - img "PR News" [ref=e584]
+        - img "Semantica" [ref=e585]
+        - img "Expomap" [ref=e586]
+        - img "Zemedia" [ref=e587]
+        - img "Unicom" [ref=e588]
+    - region "Место проведения" [ref=e589]:
+      - generic [ref=e591]: Конгресс-центр ЦМТ / Краснопресненская наб., д. 12, подъезд 4, Москва
+      - heading "Место проведения" [level=2] [ref=e592]
+      - generic "План площадки" [ref=e594]:
+        - generic [ref=e595]:
+          - text: Конференция на 6000 м
+          - superscript [ref=e596]: "2"
+        - list:
+          - listitem [ref=e597]: Зона выставки на 50+ стендов
+          - listitem [ref=e598]: 3000+ участников максимально причастных к performance-маркетингу
+          - listitem [ref=e599]: Зона для VIP-участников и спикеров
+          - listitem [ref=e600]: Зона кофе-брейка и комфортного нетворкинга для всех участников
+  - contentinfo [ref=e601]:
+    - img "CPC Forum Moscow" [ref=e603]
+    - navigation "Навигация в подвале" [ref=e604]:
+      - link "CPC.FORUM" [ref=e605] [cursor=pointer]:
+        - /url: "#top"
+      - link "Спикеры" [ref=e606] [cursor=pointer]:
+        - /url: "#speakers"
+      - link "Место проведения" [ref=e607] [cursor=pointer]:
+        - /url: "#venue"
+      - button "Контакты" [ref=e608] [cursor=pointer]
+    - generic [ref=e609]:
+      - paragraph [ref=e610]: ИП Шайхетдинов Марат Гадилович
+      - paragraph [ref=e611]: ОГРНИП 323169000258122
+      - paragraph [ref=e612]: ИНН 163206088929
+      - paragraph [ref=e613]: "Telegram: @Kirill_CPCforum"
