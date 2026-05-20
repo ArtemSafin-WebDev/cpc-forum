@@ -303,6 +303,65 @@ const speakers = [
   },
 ];
 
+const speakerDefaultBackdrop = "https://static.tildacdn.com/tild6135-6433-4361-a132-663162363966/speakers.png";
+
+const speakerVisuals = {
+  "Ксения Собчак": { backdrop: "https://static.tildacdn.com/tild6532-6364-4434-a630-646565656338/_.png" },
+  "Джон Россман": { backdrop: "https://static.tildacdn.com/tild6532-6364-4434-a630-646565656338/_.png", badge: { image: "https://static.tildacdn.com/tild3839-6662-4630-a330-626431303637/photo.svg", width: 75 } },
+  "Марат Шайхетдинов": { backdrop: "https://static.tildacdn.com/tild6165-6464-4132-b039-633161613066/speakers_2.png", badge: { image: "https://static.tildacdn.com/tild3463-3436-4337-b462-626164353830/photo.png", width: 106 } },
+  "Максим Спиридонов": { badge: { image: "https://static.tildacdn.com/tild6436-6164-4166-b339-353666623632/photo.svg", width: 114 } },
+  "Антон Ланцов": { badge: { image: "https://static.tildacdn.com/tild3762-3963-4363-b737-353462373963/photo.png", width: 106 } },
+  "Георгий Лобушкин": { badge: { image: "https://static.tildacdn.com/tild6562-3636-4336-b231-666536326232/Frame_2087325460.png", width: 99 } },
+  "Алексей Успешный": { badge: { image: "https://static.tildacdn.com/tild3764-3565-4536-a364-613236663938/photo.png", width: 47 } },
+  "Феликс Зинатуллин": { badge: { image: "https://static.tildacdn.com/tild3862-3064-4338-b861-313362306465/photo.png", width: 103 } },
+  "Антон Петроченков": { badge: { image: "https://static.tildacdn.com/tild3235-6134-4264-a436-353835653937/_.svg", width: 81 } },
+  "Ксения Баушева": { badge: { image: "https://static.tildacdn.com/tild6130-6436-4663-a665-363837353761/_.png", width: 106 } },
+  "Олег Егоров": { badge: { image: "https://static.tildacdn.com/tild3265-6237-4064-b034-616561306331/photo.png", width: 93 } },
+  "Денис Сметнёв": { backdrop: "https://static.tildacdn.com/tild6165-6464-4132-b039-633161613066/speakers_2.png", badge: { image: "https://static.tildacdn.com/tild6639-3431-4961-b635-343231306432/photo.svg", width: 97 } },
+  "Алёна Руменко": { backdrop: "https://static.tildacdn.com/tild6165-6464-4132-b039-633161613066/speakers_2.png", badge: { image: "https://static.tildacdn.com/tild6639-3431-4961-b635-343231306432/photo.svg", width: 97 } },
+  "Виктория Гузенко": { backdrop: "https://static.tildacdn.com/tild6165-6464-4132-b039-633161613066/speakers_2.png", badge: { image: "https://static.tildacdn.com/tild3931-3061-4038-b136-646262323964/photo.svg", width: 100 } },
+  "Лиза Филатова": { backdrop: "https://static.tildacdn.com/tild6165-6464-4132-b039-633161613066/speakers_2.png", badge: { image: "https://static.tildacdn.com/tild3931-3061-4038-b136-646262323964/photo.svg", width: 100 } },
+  "Артур Саркисян": { backdrop: "https://static.tildacdn.com/tild6165-6464-4132-b039-633161613066/speakers_2.png", badge: { image: "https://static.tildacdn.com/tild6536-6435-4565-b164-343138346632/photo.svg", width: 89 } },
+  "Никита Зорин": { badge: { image: "https://static.tildacdn.com/tild3064-6162-4564-b765-653435386139/photo.svg", width: 99 } },
+  "Антон Попов": { badge: { image: "https://static.tildacdn.com/tild6362-6239-4835-b764-643139383663/_.svg", width: 142 } },
+  "Мария Опритова": { badge: { image: "https://static.tildacdn.com/tild6664-3339-4436-b036-623461656566/photo.svg", width: 68 } },
+  "Алексей Дощинский": { badge: { image: "https://static.tildacdn.com/tild3961-6263-4637-b930-323162313732/photo.svg", width: 89 } },
+  "Семён Гадаев": { badge: { image: "https://static.tildacdn.com/tild3435-6431-4530-b830-393633623166/_.svg", width: 78 } },
+  "Валентин Панченко": { badge: { image: "https://static.tildacdn.com/tild3465-6564-4661-b564-616631356536/photo.svg", width: 112 } },
+  "Анастасия Девятых": { badge: { image: "https://static.tildacdn.com/tild6131-3863-4562-a166-333266376437/photo.svg", width: 87 } },
+  "Дарья Щурик": { badge: { image: "https://static.tildacdn.com/tild3539-3361-4166-b634-666366646531/photo.svg", width: 125 } },
+  "Кирилл Жаворонков": { badge: { image: "https://static.tildacdn.com/tild6365-6563-4232-a662-313866373537/photo.svg", width: 150 } },
+  "Ильяна Левина": { badge: { image: "https://static.tildacdn.com/tild3266-3435-4932-b038-316563383230/photo.png", width: 150 } },
+  "Александр Адов": { badge: { image: "https://static.tildacdn.com/tild3363-6433-4239-a231-323266323165/photo.svg", width: 79 } },
+  "Юлия Костина": { badge: { image: "https://static.tildacdn.com/tild3830-6430-4737-a637-326366393765/photo.svg", width: 113 } },
+  "Борис Синдянкин": { badge: { image: "https://static.tildacdn.com/tild6331-6561-4637-b530-326131636534/photo.png", width: 149 } },
+  "Владимир Сургай": { badge: { image: "https://static.tildacdn.com/tild6133-6134-4638-a536-303564643735/photo.svg", width: 93 } },
+  "Никита Катасонов": { badge: { image: "https://static.tildacdn.com/tild6166-3139-4662-a238-663866313063/photo.svg", width: 74 } },
+  "Сергей Стрелкин": { badge: { image: "https://static.tildacdn.com/tild3066-6637-4835-b839-383637303732/oohdesk.svg", width: 90 } },
+  "Максим Оганов": { badge: { image: "https://static.tildacdn.com/tild3038-3566-4832-b631-333866643965/oganovdigital.svg", width: 61 } },
+  "Олег Шестаков": { badge: { image: "https://static.tildacdn.com/tild3764-6230-4761-a535-313161636663/rushagency.svg", width: 61 } },
+  "Дмитрий Негодин": { badge: { image: "https://static.tildacdn.com/tild3631-6663-4234-a464-613064653166/_.svg", width: 108 } },
+  "Иван Ларцев": { badge: { image: "https://static.tildacdn.com/tild6432-3538-4535-b339-623137636534/b2bhelp.svg", width: 81 } },
+  "Владимир Лоцманов": { badge: { image: "https://static.tildacdn.com/tild3961-6262-4534-a162-386665366131/Frame_2087325460.svg", width: 99 } },
+  "Дмитрий Форман": { backdrop: "https://static.tildacdn.com/tild6165-6464-4132-b039-633161613066/speakers_2.png" },
+  "Анна Борисова": { badge: { image: "https://static.tildacdn.com/tild3164-6638-4565-b962-646239666635/photo.png", width: 99 } },
+  "Антон Власов": { badge: { image: "https://static.tildacdn.com/tild6632-3166-4165-a132-613961643761/photo.png", width: 99 } },
+  "Влад Силантьев": { backdrop: "https://static.tildacdn.com/tild6165-6464-4132-b039-633161613066/speakers_2.png", badge: { image: "https://static.tildacdn.com/tild6236-6433-4832-b231-353737343932/photo.png", width: 106 } },
+  "Анна Иванова": { badge: { image: "https://static.tildacdn.com/tild3463-3436-4337-b462-626164353830/photo.png", width: 98 } },
+  "Антон Карпов": { badge: { image: "https://static.tildacdn.com/tild6330-3562-4461-b138-336430333166/2.png", width: 98 } },
+  "Антон Истомин": { badge: { image: "https://static.tildacdn.com/tild3437-3733-4333-a433-373937653963/1.png", width: 124 } },
+  "Валерий Курземнек": { badge: { image: "https://static.tildacdn.com/tild6363-3361-4561-b633-333635626337/3.png", width: 125 } },
+  "Максим Попов": { badge: { image: "https://static.tildacdn.com/tild3037-3864-4932-b534-663235623639/4.png", width: 171 } },
+  "Кристина Строкань": { badge: { image: "https://static.tildacdn.com/tild6137-3862-4263-a163-643330663665/6.png", width: 171 } },
+  "Ольга Маркина": { badge: { image: "https://static.tildacdn.com/tild6632-6432-4964-a136-616132326439/5.png", width: 95 } },
+  "Тимур Меджидов": { badge: { image: "https://static.tildacdn.com/tild3863-6237-4536-b063-306139366231/2563.png", width: 84 } },
+  "Тома Суворова": { badge: { image: "https://static.tildacdn.com/tild3262-3530-4264-b037-646131343563/2564.png", width: 175 } },
+  "Дмитрий Ледовских": { badge: { image: "https://static.tildacdn.com/tild6538-3233-4831-a438-316135616234/2566.png", width: 183 } },
+  "Дмитрий Гапоненко": { badge: { image: "https://static.tildacdn.com/tild3966-3162-4663-b931-393862353064/2568.png", width: 156 } },
+  "Александр Бушмакин": { badge: { image: "https://static.tildacdn.com/tild3335-6466-4532-b339-396635306565/2572.png", width: 93 } },
+  "Влад Шевченко": { badge: { image: "https://static.tildacdn.com/tild6266-3839-4531-a434-643437333432/2570.png", width: 76 } },
+};
+
 const toggleMenu = () => {
   if (!menuButton || !menu) return;
   const isOpen = menu.classList.toggle("site-header__drawer--open");
@@ -354,11 +413,28 @@ const renderSpeakers = () => {
     const card = document.createElement("article");
     card.className = speaker.live ? "speaker-card speaker-card--live" : "speaker-card";
 
+    const visual = speakerVisuals[speaker.name] || {};
+    const media = document.createElement("div");
+    media.className = "speaker-card__media";
+    media.style.setProperty("--speaker-card-bg", `url("${visual.backdrop || speakerDefaultBackdrop}")`);
+
     const image = document.createElement("img");
     image.className = "speaker-card__photo";
     image.src = speaker.image;
     image.alt = speaker.name;
     image.loading = "lazy";
+
+    if (visual.badge) {
+      const badge = document.createElement("img");
+      badge.className = "speaker-card__badge";
+      badge.src = visual.badge.image;
+      badge.alt = "";
+      badge.loading = "lazy";
+      badge.style.width = `${visual.badge.width}px`;
+      media.append(badge);
+    }
+
+    media.append(image);
 
     const name = document.createElement("h3");
     name.className = "speaker-card__name";
@@ -368,7 +444,7 @@ const renderSpeakers = () => {
     role.className = "speaker-card__role";
     role.textContent = speaker.role;
 
-    card.append(image, name, role);
+    card.append(media, name, role);
     fragment.append(card);
   });
 

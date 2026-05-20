@@ -481,15 +481,24 @@ button {
 }
 
 .hero__stats {
-  display: grid;
-  width: 486px;
-  grid-template-columns: repeat(3, 1fr);
-  margin: 31px auto 0;
-  padding: 12px 28px 10px;
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  border-radius: 999px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08));
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  display: flex;
+  width: 484px;
+  min-height: 66px;
+  align-items: center;
+  justify-content: center;
+  gap: 64px;
+  margin: 32px auto 0;
+  padding: 9px 39px;
+  border: 1px solid #666;
+  border-radius: 66px;
+  background-image: linear-gradient(0.406turn, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.1) 26%, rgba(255, 255, 255, 0.1) 74%, rgba(255, 255, 255, 0.3) 100%);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.hero__stat {
+  flex: 0 0 92px;
+  text-align: center;
 }
 
 .hero__avatars {
@@ -502,7 +511,7 @@ button {
 .hero__stat dt {
   font-family: var(--font-display);
   font-size: 24px;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1;
 }
 
@@ -510,6 +519,7 @@ button {
   margin: 8px 0 0;
   color: #9a9a9a;
   font-size: 14px;
+  font-weight: 500;
   line-height: 14px;
   text-transform: uppercase;
 }
@@ -695,6 +705,11 @@ button {
   align-items: start;
 }
 
+.features .section__head,
+.features__grid {
+  margin-inline: 20px;
+}
+
 .features__column {
   display: grid;
   gap: 8px;
@@ -870,17 +885,44 @@ button {
   margin-left: 151px;
 }
 
+.speakers .section__lead {
+  color: #fff;
+}
+
 .speaker-card {
   position: relative;
 }
 
-.speaker-card__photo {
+.speaker-card:hover {
+  z-index: 2;
+}
+
+.speaker-card__media {
+  position: relative;
   width: 213px;
   height: 255px;
   border-radius: 8px;
-  background: #121212 url("https://static.tildacdn.com/tild6135-6433-4361-a132-663162363966/speakers.png") center / cover;
+  overflow: hidden;
+  background: #121212 var(--speaker-card-bg, url("https://static.tildacdn.com/tild6135-6433-4361-a132-663162363966/speakers.png")) center / cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.speaker-card__photo {
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   object-position: top center;
+}
+
+.speaker-card__badge {
+  position: absolute;
+  z-index: 2;
+  top: 10px;
+  left: 10px;
+  height: auto;
+  max-width: calc(100% - 20px);
+  pointer-events: none;
 }
 
 .speaker-card--live::after {
@@ -907,6 +949,14 @@ button {
   color: rgba(255, 255, 255, 0.86);
   font-size: 16px;
   line-height: 1.24;
+}
+
+@media (hover: hover) {
+  .speaker-card__media:hover,
+  .speaker-card:hover .speaker-card__media {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  }
 }
 
 .program {
@@ -1870,8 +1920,19 @@ button {
   }
 
   .hero__stats {
-    width: 100%;
-    padding-inline: 16px;
+    width: min(300px, calc(100vw - 20px));
+    min-height: 60px;
+    gap: 24px;
+    padding: 9px 17px;
+    border-radius: 24px;
+  }
+
+  .hero__stat {
+    flex-basis: auto;
+  }
+
+  .hero__stat dd {
+    line-height: 12px;
   }
 
   .hero__avatars img {
@@ -1944,6 +2005,11 @@ button {
   .features__grid {
     grid-template-columns: 1fr;
     gap: 8px;
+  }
+
+  .features .section__head,
+  .features__grid {
+    margin-inline: 0;
   }
 
   .features__column {
@@ -2111,7 +2177,7 @@ button {
     gap: 28px 16px;
   }
 
-  .speaker-card__photo {
+  .speaker-card__media {
     width: 100%;
     height: clamp(119px, 31vw, 255px);
   }
@@ -2338,7 +2404,7 @@ button {
     line-height: 1.42;
   }
 
-  .speaker-card__photo {
+  .speaker-card__media {
     height: 119px;
   }
 
@@ -2363,11 +2429,11 @@ button {
   }
 
   .hero__stat dt {
-    font-size: 26px;
+    font-size: 20px;
   }
 
   .hero__stat dd {
-    font-size: 10px;
+    font-size: 12px;
   }
 
   .countdown__item {
