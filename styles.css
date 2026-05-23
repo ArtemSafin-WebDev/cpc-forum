@@ -1184,6 +1184,48 @@ button {
   }
 }
 
+@media (min-width: 761px) and (max-width: 900px) {
+  .hero__bottom {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 17rem);
+    grid-template-areas:
+      "label label"
+      "items action";
+    align-items: center;
+    gap: 10px 18px;
+    min-height: 134px;
+    padding: 14px 18px;
+  }
+
+  .hero__bottom .countdown {
+    display: contents;
+  }
+
+  .hero__bottom .countdown__label {
+    grid-area: label;
+    flex: none;
+    font-size: 28px;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .hero__bottom .countdown__label br {
+    display: none;
+  }
+
+  .hero__bottom .countdown__items {
+    grid-area: items;
+    justify-content: center;
+  }
+
+  .hero__bottom .button--wide {
+    grid-area: action;
+    width: 100%;
+    justify-self: end;
+  }
+}
+
 @media (max-width: 760px) {
   .hero__bottom {
     right: auto;
@@ -1456,6 +1498,16 @@ button {
   line-height: 14px;
 }
 
+@media (max-width: 1100px) {
+  .hero__bottom .countdown__item span {
+    margin-top: 5px;
+    max-width: 100%;
+    font-size: 12px;
+    line-height: 12px;
+    white-space: nowrap;
+  }
+}
+
 @media (max-width: 760px) {
   .hero__bottom .countdown__item span {
     margin-top: 5px;
@@ -1628,9 +1680,9 @@ button {
 @media (min-width: 761px) and (max-width: 900px) {
   .organizer__person {
     top: auto;
-    right: -200px;
+    right: clamp(-90px, -8vw, -70px);
     bottom: 0;
-    width: 620px;
+    width: clamp(520px, 64vw, 580px);
   }
 }
 
@@ -1787,7 +1839,7 @@ button {
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
 }
 
-.feature-card__trigger::after {
+.feature-card__icon {
   position: absolute;
   right: 18px;
   top: 50%;
@@ -1795,7 +1847,6 @@ button {
   height: 40px;
   color: #414141;
   opacity: 1;
-  content: "";
   transition:
     color 180ms ease,
     transform 300ms ease;
@@ -1803,41 +1854,32 @@ button {
 }
 
 @media (max-width: 760px) {
-  .feature-card__trigger::after {
+  .feature-card__icon {
     right: 18px;
   }
 }
 
-.feature-card__trigger::before,
-.feature-card__trigger::after {
+.feature-card__icon::before,
+.feature-card__icon::after {
   position: absolute;
+  left: 50%;
   top: 50%;
   width: 22px;
   height: 1px;
   background: currentColor;
   content: "";
+  transform: translate(-50%, -50%);
 }
 
-.feature-card__trigger::before {
-  right: 27px;
-  transform: translateY(-50%);
+.feature-card__icon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
 }
 
-.feature-card__trigger::after {
-  right: 27px;
-  transform: translateY(-50%) rotate(90deg);
-}
-
-.feature-card__trigger[aria-expanded="true"]::before {
+.feature-card__trigger[aria-expanded="true"] .feature-card__icon {
   transform: translateY(-50%) rotate(45deg);
 }
 
-.feature-card__trigger[aria-expanded="true"]::after {
-  transform: translateY(-50%) rotate(135deg);
-}
-
-.feature-card__trigger:hover::before,
-.feature-card__trigger:hover::after {
+.feature-card__trigger:hover .feature-card__icon {
   color: #04cbc3;
 }
 
@@ -3416,18 +3458,140 @@ button {
 }
 
 @media (max-width: 1100px) {
+  .afterparty-ticket {
+    width: 100%;
+    max-width: 100%;
+  }
+
   .afterparty-ticket__content {
-    grid-template-columns: 390px minmax(360px, 1fr);
+    grid-template-columns: minmax(320px, 390px) minmax(220px, 1fr);
     gap: 20px;
-    padding-right: 300px;
+    padding-right: 280px;
   }
 
   .afterparty-ticket__image {
     right: 4px;
+    width: 300px;
   }
 }
 
-@media (max-width: 900px) {
+@media (min-width: 431px) and (max-width: 900px) {
+  .afterparty-ticket {
+    min-height: 248px;
+    margin-top: 20px;
+    margin-bottom: 24px;
+    border-radius: 28px;
+    background: #ff5f38 url("./assets/afterparty-bg.png") center bottom / cover
+      no-repeat;
+  }
+
+  .afterparty-ticket__content {
+    min-height: 248px;
+    grid-template-columns: minmax(230px, 270px) minmax(160px, 1fr);
+    gap: 16px;
+    padding: 20px 218px 16px 16px;
+  }
+
+  .afterparty-ticket__title {
+    margin-bottom: 10px;
+    font-size: 32px;
+  }
+
+  .afterparty-ticket__meta {
+    min-height: 38px;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .afterparty-ticket__price {
+    font-size: 32px;
+  }
+
+  .afterparty-ticket__time {
+    gap: 3px;
+    padding-left: 12px;
+    border-left-width: 4px;
+  }
+
+  .afterparty-ticket__time span:first-child {
+    font-size: 17px;
+  }
+
+  .afterparty-ticket__time span:last-child {
+    font-size: 12px;
+  }
+
+  .afterparty-ticket__button {
+    width: 218px;
+    min-height: 52px;
+    font-size: 16px;
+  }
+
+  .afterparty-ticket__button-icon {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+  }
+
+  .afterparty-ticket__list {
+    gap: 10px;
+    margin-top: 2px;
+  }
+
+  .afterparty-ticket__list li {
+    min-height: 20px;
+    padding-left: 26px;
+    font-size: 14px;
+    line-height: 1.25;
+  }
+
+  .afterparty-ticket__list li::before {
+    width: 18px;
+    height: 18px;
+  }
+
+  .afterparty-ticket__image {
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 218px;
+    height: 100%;
+    object-position: center top;
+  }
+}
+
+@media (min-width: 431px) and (max-width: 700px) {
+  .afterparty-ticket {
+    min-height: 340px;
+  }
+
+  .afterparty-ticket__content {
+    min-height: 340px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 18px 174px 18px 16px;
+  }
+
+  .afterparty-ticket__meta {
+    align-items: center;
+    flex-direction: row;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .afterparty-ticket__time {
+    min-height: 0;
+  }
+
+  .afterparty-ticket__image {
+    top: 0;
+    bottom: 0;
+    width: 164px;
+    height: 100%;
+  }
+}
+
+@media (max-width: 430px) {
   .afterparty-ticket {
     width: 92vw;
     max-width: 92vw;
