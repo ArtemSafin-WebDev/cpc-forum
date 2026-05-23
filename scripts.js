@@ -3,28 +3,54 @@ const menu = document.querySelector("[data-menu]");
 const modal = document.querySelector("[data-partner-modal]");
 const openModalButtons = document.querySelectorAll("[data-open-partner]");
 const closeModalButton = document.querySelector("[data-close-partner]");
+const partnerForm = document.querySelector("[data-partner-form]");
+const phoneInput = document.querySelector("[data-phone-mask]");
 const programTabs = document.querySelector("[data-program-tabs]");
 const programList = document.querySelector("[data-program-list]");
 const countdowns = document.querySelectorAll("[data-countdown]");
 const featureAccordions = document.querySelectorAll("[data-accordion]");
+const eventVideoLinks = document.querySelectorAll("[data-event-video]");
 const stickyCountdown = document.querySelector(".hero__bottom");
 const mobileStickyQuery = window.matchMedia("(max-width: 760px)");
 const mobileStickyTrigger = 2300;
+const modalVisibleClass = "partner-modal--visible";
+const modalTransitionMs = 220;
+let modalCloseTimer;
 
 const toggleMenu = () => {
   if (!menuButton || !menu) return;
   const isOpen = menu.classList.toggle("site-header__drawer--open");
   menuButton.setAttribute("aria-expanded", String(isOpen));
+  menuButton.setAttribute("aria-label", isOpen ? "Закрыть меню" : "Открыть меню");
 };
 
 const closeMenu = () => {
   if (!menuButton || !menu) return;
   menu.classList.remove("site-header__drawer--open");
   menuButton.setAttribute("aria-expanded", "false");
+  menuButton.setAttribute("aria-label", "Открыть меню");
 };
 
 menuButton?.addEventListener("click", toggleMenu);
 menu?.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+eventVideoLinks.forEach((link) => link.addEventListener("click", closeMenu));
+
+if (window.Fancybox) {
+  Fancybox.bind('[data-fancybox="event-video"]', {
+    Carousel: {
+      Html: {
+        preload: false,
+      },
+    },
+    Toolbar: {
+      display: {
+        left: [],
+        middle: [],
+        right: ["close"],
+      },
+    },
+  });
+}
 
 const updateStickyCountdown = () => {
   if (!stickyCountdown) return;
@@ -41,22 +67,129 @@ mobileStickyQuery.addEventListener?.("change", updateStickyCountdown);
 const openPartnerModal = () => {
   if (!modal) return;
   if (typeof modal.showModal === "function") {
+    window.clearTimeout(modalCloseTimer);
+    closeMenu();
     modal.showModal();
     document.body.classList.add("modal-open");
+    requestAnimationFrame(() => modal.classList.add(modalVisibleClass));
+    partnerForm?.querySelector(".field__input")?.focus({ preventScroll: true });
   }
 };
 
 const closePartnerModal = () => {
-  if (!modal) return;
-  modal.close();
-  document.body.classList.remove("modal-open");
+  if (!modal?.open) return;
+  window.clearTimeout(modalCloseTimer);
+  modal.classList.remove(modalVisibleClass);
+  modalCloseTimer = window.setTimeout(() => {
+    if (modal.open) modal.close();
+    document.body.classList.remove("modal-open");
+  }, modalTransitionMs);
 };
 
 openModalButtons.forEach((button) => button.addEventListener("click", openPartnerModal));
 closeModalButton?.addEventListener("click", closePartnerModal);
-modal?.addEventListener("close", () => document.body.classList.remove("modal-open"));
+modal?.addEventListener("close", () => {
+  window.clearTimeout(modalCloseTimer);
+  modal.classList.remove(modalVisibleClass);
+  document.body.classList.remove("modal-open");
+});
+modal?.addEventListener("cancel", (event) => {
+  event.preventDefault();
+  closePartnerModal();
+});
 modal?.addEventListener("click", (event) => {
   if (event.target === modal) closePartnerModal();
+});
+
+const InputmaskConstructor = window.Inputmask || window.default;
+
+if (phoneInput && typeof InputmaskConstructor === "function") {
+  InputmaskConstructor({
+    mask: "+7 (999) 999-9999",
+    clearIncomplete: false,
+    showMaskOnHover: false,
+    onBeforeMask: (value) => {
+      const digits = value.replace(/\D/g, "");
+      if (digits.startsWith("8") || digits.startsWith("7")) return digits.slice(1);
+      return digits;
+    },
+    onBeforePaste: (value) => {
+      const digits = value.replace(/\D/g, "");
+      if (digits.startsWith("8") || digits.startsWith("7")) return digits.slice(1);
+      return digits;
+    },
+  }).mask(phoneInput);
+  phoneInput.dataset.maskReady = "true";
+}
+
+const setFieldError = (input, message = "") => {
+  const field = input.closest(".field");
+  const error = field?.querySelector(".field__error");
+  field?.classList.toggle("field--invalid", Boolean(message));
+  input.setAttribute("aria-invalid", String(Boolean(message)));
+  if (error) error.textContent = message;
+};
+
+const validatePartnerInput = (input) => {
+  const value = input.value.trim();
+
+  if (input.required && !value) {
+    setFieldError(input, "Обязательное поле");
+    return false;
+  }
+
+  if (input.matches("[data-phone-mask]")) {
+    const phoneDigits = input.inputmask?.unmaskedvalue() || value.replace(/\D/g, "");
+    if (input.required && !phoneDigits) {
+      setFieldError(input, "Обязательное поле");
+      return false;
+    }
+
+    if (input.inputmask ? !input.inputmask.isComplete() : phoneDigits.length !== 11) {
+      setFieldError(input, "Введите телефон полностью");
+      return false;
+    }
+  }
+
+  setFieldError(input);
+  return true;
+};
+
+const validatePartnerForm = () => {
+  if (!partnerForm) return true;
+  const inputs = [...partnerForm.querySelectorAll(".field__input")];
+  let firstInvalid = null;
+  inputs.forEach((input) => {
+    const isValid = validatePartnerInput(input);
+    if (!isValid && !firstInvalid) firstInvalid = input;
+  });
+  firstInvalid?.focus({ preventScroll: true });
+  return !firstInvalid;
+};
+
+phoneInput?.addEventListener("input", () => {
+  if (phoneInput.closest(".field")?.classList.contains("field--invalid")) {
+    validatePartnerInput(phoneInput);
+  }
+});
+
+phoneInput?.addEventListener("blur", () => {
+  validatePartnerInput(phoneInput);
+});
+
+partnerForm?.querySelectorAll(".field__input").forEach((input) => {
+  input.addEventListener("input", () => {
+    if (!input.matches("[data-phone-mask]") && input.closest(".field")?.classList.contains("field--invalid")) {
+      validatePartnerInput(input);
+    }
+  });
+});
+
+partnerForm?.addEventListener("submit", (event) => {
+  if (!validatePartnerForm()) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
 });
 
 const getInitials = (name) => name

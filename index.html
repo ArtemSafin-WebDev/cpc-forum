@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://static.tildacdn.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.14/dist/fancybox/fancybox.css">
     <link rel="stylesheet" href="./styles.css">
   </head>
   <body>
@@ -29,7 +30,7 @@
           <a class="button button--teal button--small" href="https://qtickets.ru/event/217252" target="_blank" rel="noreferrer">Приобрести билет</a>
         </div>
         <button class="site-header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
-          <span></span><span></span>
+          <span></span><span></span><span></span>
         </button>
       </div>
       <div class="site-header__drawer" data-menu>
@@ -57,7 +58,16 @@
             <span class="hero__title-line hero__title-line--top">Форум про <span class="hero__title-accent">performance-маркетинг</span></span>
             <span class="hero__title-line hero__title-line--bottom">
               <span>и рекламные системы</span>
-              <a class="hero__video-link" href="#gallery" aria-label="Как это было в 2025">
+              <a
+                class="hero__video-link"
+                href="https://rutube.ru/play/embed/3e7e5c7a1c0f46aad69a70916b54c447"
+                data-fancybox="event-video"
+                data-type="iframe"
+                data-width="960"
+                data-height="540"
+                data-preload="false"
+                data-event-video
+                aria-label="Как это было в 2025">
                 <span class="hero__play" aria-hidden="true">
                   <img src="./assets/icon-play.svg" alt="">
                 </span>
@@ -69,7 +79,9 @@
           <div class="hero__actions">
             <a class="button button--teal button--large button--icon" href="https://qtickets.ru/event/217252" target="_blank" rel="noreferrer">
               <span class="button__circle" aria-hidden="true">
-                <img src="./assets/icon-button.svg" alt="">
+                <svg viewBox="0 0 64 64" focusable="false">
+                  <path d="M42.5 32L21.5 32M42.5 32L33.5 41M42.5 32L33.5 23" />
+                </svg>
               </span>
               <span>Приобрести билет</span>
             </a>
@@ -110,7 +122,9 @@
         </div>
         <a class="button button--teal button--wide button--icon" href="https://qtickets.ru/event/217252" target="_blank" rel="noreferrer">
           <span class="button__circle" aria-hidden="true">
-            <img src="./assets/icon-button.svg" alt="">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <path d="M42.5 32L21.5 32M42.5 32L33.5 41M42.5 32L33.5 23" />
+            </svg>
           </span>
           <span>Приобрести билет</span>
         </a>
@@ -436,11 +450,11 @@
           </article>
           <article class="speaker-card">
             <div class="speaker-card__media" style="--speaker-card-bg: url(&quot;https://static.tildacdn.com/tild6135-6433-4361-a132-663162363966/speakers.png&quot;);">
-              <img class="speaker-card__badge" src="https://static.tildacdn.com/tild3465-6564-4661-b564-616631356536/photo.svg" alt="" loading="lazy" style="--speaker-badge-width: 112px; --speaker-badge-mobile-width: 75px;">
-              <img class="speaker-card__photo" src="https://static.tildacdn.com/tild3335-6532-4466-a337-363032303565/_.png" alt="Валентин Панченко" loading="lazy">
+              <img class="speaker-card__badge" src="https://static.tildacdn.com/tild3465-6564-4661-b564-616631356536/photo.svg" alt="" loading="lazy" style="--speaker-badge-width: 112px; --speaker-badge-mobile-width: 74px;">
+              <img class="speaker-card__photo" src="https://static.tildacdn.com/tild3163-3733-4963-b965-313964636363/_.png" alt="Марина Мачерет" loading="lazy">
             </div>
-            <h3 class="speaker-card__name">Валентин Панченко</h3>
-            <p class="speaker-card__role">Head of Digital Marketing в «Медиалогии»</p>
+            <h3 class="speaker-card__name">Марина Мачерет</h3>
+            <p class="speaker-card__role">Директор по маркетингу в «Медиалогии»</p>
           </article>
           <article class="speaker-card">
             <div class="speaker-card__media" style="--speaker-card-bg: url(&quot;https://static.tildacdn.com/tild6135-6433-4361-a132-663162363966/speakers.png&quot;);">
@@ -449,14 +463,6 @@
             </div>
             <h3 class="speaker-card__name">Анастасия Девятых</h3>
             <p class="speaker-card__role">СМО Lapochka Drinks</p>
-          </article>
-          <article class="speaker-card">
-            <div class="speaker-card__media" style="--speaker-card-bg: url(&quot;https://static.tildacdn.com/tild6135-6433-4361-a132-663162363966/speakers.png&quot;);">
-              <img class="speaker-card__badge" src="https://static.tildacdn.com/tild3539-3361-4166-b634-666366646531/photo.svg" alt="" loading="lazy" style="--speaker-badge-width: 125px; --speaker-badge-mobile-width: 84px;">
-              <img class="speaker-card__photo" src="https://static.tildacdn.com/tild3365-6132-4133-b536-343037643836/_.png" alt="Дарья Щурик" loading="lazy">
-            </div>
-            <h3 class="speaker-card__name">Дарья Щурик</h3>
-            <p class="speaker-card__role">Ex Product Owner Revolut / Head of Product Ozon Global</p>
           </article>
           <article class="speaker-card">
             <div class="speaker-card__media" style="--speaker-card-bg: url(&quot;https://static.tildacdn.com/tild6135-6433-4361-a132-663162363966/speakers.png&quot;);">
@@ -755,6 +761,22 @@
           </article>
           <article class="speaker-card">
             <div class="speaker-card__media" style="--speaker-card-bg: url(&quot;https://static.tildacdn.com/tild6135-6433-4361-a132-663162363966/speakers.png&quot;);">
+              <img class="speaker-card__badge" src="https://static.tildacdn.com/tild6136-3934-4437-a635-323238626466/2574.png" alt="" loading="lazy" style="--speaker-badge-width: 130px; --speaker-badge-mobile-width: 74px;">
+              <img class="speaker-card__photo" src="https://static.tildacdn.com/tild3439-3263-4332-b232-623561366234/_.png" alt="Владлен Строкань" loading="lazy">
+            </div>
+            <h3 class="speaker-card__name">Владлен Строкань</h3>
+            <p class="speaker-card__role">Основатель Wildbox - платформа аналитики маркетплейсов и AI решений для предпринимателей.</p>
+          </article>
+          <article class="speaker-card">
+            <div class="speaker-card__media" style="--speaker-card-bg: url(&quot;https://static.tildacdn.com/tild6135-6433-4361-a132-663162363966/speakers.png&quot;);">
+              <img class="speaker-card__badge" src="https://static.tildacdn.com/tild6535-3966-4235-a261-363636643131/2575.png" alt="" loading="lazy" style="--speaker-badge-width: 47px; --speaker-badge-mobile-width: 27px;">
+              <img class="speaker-card__photo" src="https://static.tildacdn.com/tild6361-6533-4230-a435-626234643066/_.png" alt="Сергей Грудинин" loading="lazy">
+            </div>
+            <h3 class="speaker-card__name">Сергей Грудинин</h3>
+            <p class="speaker-card__role">Директор по развитию MaxDash</p>
+          </article>
+          <article class="speaker-card speaker-card--placeholder">
+            <div class="speaker-card__media">
               <img class="speaker-card__photo" src="https://static.tildacdn.com/tild6365-3036-4231-b339-386461386665/photo.png" alt="Скоро в программе" loading="lazy">
             </div>
             <h3 class="speaker-card__name">Скоро в программе</h3>
@@ -825,7 +847,9 @@
             </ul>
             <a class="button button--teal button--icon" href="https://qtickets.ru/event/217252" target="_blank" rel="noreferrer">
               <span class="button__circle" aria-hidden="true">
-                <img src="./assets/icon-button.svg" alt="">
+                <svg viewBox="0 0 64 64" focusable="false">
+                  <path d="M42.5 32L21.5 32M42.5 32L33.5 41M42.5 32L33.5 23" />
+                </svg>
               </span>
               <span>Приобрести билет</span>
             </a>
@@ -844,7 +868,9 @@
             </ul>
             <a class="button button--teal button--icon" href="https://qtickets.ru/event/217252" target="_blank" rel="noreferrer">
               <span class="button__circle" aria-hidden="true">
-                <img src="./assets/icon-button.svg" alt="">
+                <svg viewBox="0 0 64 64" focusable="false">
+                  <path d="M42.5 32L21.5 32M42.5 32L33.5 41M42.5 32L33.5 23" />
+                </svg>
               </span>
               <span>Приобрести билет</span>
             </a>
@@ -864,7 +890,9 @@
             </ul>
             <a class="button button--teal button--icon" href="https://qtickets.ru/event/217252" target="_blank" rel="noreferrer">
               <span class="button__circle" aria-hidden="true">
-                <img src="./assets/icon-button.svg" alt="">
+                <svg viewBox="0 0 64 64" focusable="false">
+                  <path d="M42.5 32L21.5 32M42.5 32L33.5 41M42.5 32L33.5 23" />
+                </svg>
               </span>
               <span>Приобрести билет</span>
             </a>
@@ -1133,8 +1161,7 @@
           <div class="venue__map">
             <iframe
               src="https://yandex.ru/map-widget/v1/?lang=ru_RU&scroll=true&source=constructor-api&um=constructor%3A4386a4f8f0810f7970df49712d517a480828cdf6bbf32bb6aba5a9b1a221cb96"
-              title="Карта проезда к Конгресс-центру ЦМТ"
-              loading="lazy">
+              title="Карта проезда к Конгресс-центру ЦМТ">
             </iframe>
           </div>
           <div class="venue__plan" aria-label="План площадки">
@@ -1177,30 +1204,36 @@
     </footer>
 
     <dialog class="partner-modal" data-partner-modal>
-      <form class="partner-modal__box" method="dialog">
+      <form class="partner-modal__box" method="dialog" novalidate data-partner-form>
         <button class="partner-modal__close" type="button" aria-label="Закрыть" data-close-partner>×</button>
-        <p class="section__eyebrow">Станьте партнером</p>
-        <h2 class="partner-modal__title">Оставьте контакты</h2>
+        <h2 class="partner-modal__title">Станьте партнером конференции</h2>
         <label class="field">
           <span class="field__label">Ваше имя</span>
-          <input class="field__input" name="name" type="text" required>
+          <input class="field__input" name="name" type="text" placeholder="Ваше имя" autocomplete="name" required>
+          <span class="field__error" aria-live="polite"></span>
         </label>
         <label class="field">
           <span class="field__label">Компания</span>
-          <input class="field__input" name="company" type="text" required>
+          <input class="field__input" name="company" type="text" placeholder="Компания" autocomplete="organization" required>
+          <span class="field__error" aria-live="polite"></span>
         </label>
         <label class="field">
           <span class="field__label">Номер телефона</span>
-          <input class="field__input" name="phone" type="tel" placeholder="+7 (999) 999-9999" required>
+          <input class="field__input" name="phone" type="tel" inputmode="tel" placeholder="Номер телефона" autocomplete="tel" data-phone-mask required>
+          <span class="field__error" aria-live="polite"></span>
         </label>
         <label class="field">
           <span class="field__label">Логин в Telegram</span>
-          <input class="field__input" name="telegram" type="text" required>
+          <input class="field__input" name="telegram" type="text" placeholder="Логин в Telegram" autocomplete="off" required>
+          <span class="field__error" aria-live="polite"></span>
         </label>
-        <button class="button button--teal" type="submit">Отправить заявку</button>
+        <button class="button button--teal partner-modal__submit" type="submit">Стать партнером</button>
+        <p class="partner-modal__consent">Нажимая кнопку, вы даете согласие на обработку персональных данных.</p>
       </form>
     </dialog>
 
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.14/dist/fancybox/fancybox.umd.js"></script>
+    <script src="./assets/vendor/inputmask.min.js"></script>
     <script src="./scripts.js"></script>
   </body>
 </html>
