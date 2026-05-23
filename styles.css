@@ -1488,6 +1488,18 @@ button {
   background: #18191a url("./assets/organizer-bg.png") center / cover no-repeat;
 }
 
+@media (min-width: 761px) and (max-width: 1220px) {
+  .organizer__panel {
+    min-height: 580px;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .organizer__panel {
+    min-height: 650px;
+  }
+}
+
 @media (max-width: 760px) {
   .organizer__panel {
     min-height: 905px;
@@ -1504,6 +1516,20 @@ button {
   z-index: 2;
   max-width: 744px;
   padding: 32px 0 0 32px;
+}
+
+@media (min-width: 761px) and (max-width: 1220px) {
+  .organizer__content {
+    max-width: min(58%, 632px);
+    padding-bottom: 32px;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .organizer__content {
+    max-width: 390px;
+    padding-bottom: 40px;
+  }
 }
 
 @media (max-width: 760px) {
@@ -1530,6 +1556,12 @@ button {
   }
 }
 
+@media (min-width: 761px) and (max-width: 900px) {
+  .organizer__title {
+    font-size: 52px;
+  }
+}
+
 .organizer__text {
   width: 708px;
   max-width: 100%;
@@ -1537,6 +1569,19 @@ button {
   color: #fff;
   font-size: 20px;
   line-height: 1.4;
+}
+
+@media (min-width: 761px) and (max-width: 1220px) {
+  .organizer__text {
+    width: clamp(390px, 52vw, 560px);
+    font-size: clamp(18px, 2vw, 20px);
+  }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .organizer__text {
+    width: 360px;
+  }
 }
 
 @media (max-width: 760px) {
@@ -1569,6 +1614,24 @@ button {
   bottom: auto;
   width: 703px;
   max-width: none;
+}
+
+@media (min-width: 761px) and (max-width: 1220px) {
+  .organizer__person {
+    top: auto;
+    right: clamp(-90px, -7vw, -30px);
+    bottom: 0;
+    width: clamp(520px, 60vw, 660px);
+  }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .organizer__person {
+    top: auto;
+    right: -200px;
+    bottom: 0;
+    width: 620px;
+  }
 }
 
 @media (max-width: 760px) {
@@ -2122,6 +2185,12 @@ button {
   border-radius: 0;
   background: transparent;
   object-fit: contain;
+}
+
+@media (min-width: 761px) and (max-width: 1100px) {
+  .speaker-card__live--image {
+    left: 0;
+  }
 }
 
 @media (max-width: 760px) {
