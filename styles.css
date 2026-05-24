@@ -4730,12 +4730,15 @@ button {
   background: #000;
   overflow: hidden;
   --footer-muted: #717171;
+  --footer-sticky-clearance: 0px;
 }
 
 @media (max-width: 760px) {
   .site-footer {
     --footer-scale: clamp(1, calc((100vw - 8px) / 320px), 1.146875);
+    --footer-sticky-clearance: calc(212px + env(safe-area-inset-bottom));
     min-height: calc(400px * var(--footer-scale));
+    padding-bottom: var(--footer-sticky-clearance);
   }
 }
 
@@ -4871,7 +4874,8 @@ button {
 @media (min-width: 761px) and (max-width: 1220px) {
   .site-footer {
     min-height: auto;
-    padding: 64px 16px 44px;
+    --footer-sticky-clearance: calc(178px + env(safe-area-inset-bottom));
+    padding: 64px 16px var(--footer-sticky-clearance);
   }
 
   .site-footer__inner {
